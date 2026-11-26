@@ -24,17 +24,17 @@
         "targets": 109
       },
       {
-        "player_id": "00-0037239",
-        "name": "C.Olave",
-        "position": "WR",
-        "team": "NO",
-        "targets": 102
-      },
-      {
         "player_id": "00-0040667",
         "name": "M.Golden",
         "position": "WR",
         "team": "GB",
+        "targets": 107
+      },
+      {
+        "player_id": "00-0037239",
+        "name": "C.Olave",
+        "position": "WR",
+        "team": "NO",
         "targets": 102
       },
       {
@@ -94,6 +94,13 @@
         "targets": 84
       },
       {
+        "player_id": "00-0038124",
+        "name": "C.Watson",
+        "position": "WR",
+        "team": "GB",
+        "targets": 83
+      },
+      {
         "player_id": "00-0037740",
         "name": "G.Wilson",
         "position": "WR",
@@ -120,13 +127,6 @@
         "position": "WR",
         "team": "ATL",
         "targets": 80
-      },
-      {
-        "player_id": "00-0038124",
-        "name": "C.Watson",
-        "position": "WR",
-        "team": "GB",
-        "targets": 79
       },
       {
         "player_id": "00-0036410",
@@ -241,6 +241,13 @@
         "targets": 61
       },
       {
+        "player_id": "00-0038996",
+        "name": "T.Kraft",
+        "position": "TE",
+        "team": "GB",
+        "targets": 61
+      },
+      {
         "player_id": "00-0040128",
         "name": "T.Warren",
         "position": "TE",
@@ -339,17 +346,17 @@
         "targets": 56
       },
       {
+        "player_id": "00-0037840",
+        "name": "K.Williams",
+        "position": "RB",
+        "team": "LA",
+        "targets": 56
+      },
+      {
         "player_id": "00-0039410",
         "name": "R.Flournoy",
         "position": "WR",
         "team": "DAL",
-        "targets": 56
-      },
-      {
-        "player_id": "00-0038996",
-        "name": "T.Kraft",
-        "position": "TE",
-        "team": "GB",
         "targets": 56
       },
       {
@@ -430,13 +437,6 @@
         "targets": 52
       },
       {
-        "player_id": "00-0037840",
-        "name": "K.Williams",
-        "position": "RB",
-        "team": "LA",
-        "targets": 51
-      },
-      {
         "player_id": "00-0035229",
         "name": "T.Hockenson",
         "position": "TE",
@@ -490,6 +490,13 @@
         "name": "J.Warren",
         "position": "RB",
         "team": "PIT",
+        "targets": 46
+      },
+      {
+        "player_id": "00-0033110",
+        "name": "T.Higbee",
+        "position": "TE",
+        "team": "LA",
         "targets": 46
       },
       {
@@ -567,13 +574,6 @@
         "name": "P.Freiermuth",
         "position": "TE",
         "team": "PIT",
-        "targets": 43
-      },
-      {
-        "player_id": "00-0033110",
-        "name": "T.Higbee",
-        "position": "TE",
-        "team": "LA",
         "targets": 43
       },
       {
@@ -843,6 +843,13 @@
         "targets": 32
       },
       {
+        "player_id": "00-0040590",
+        "name": "K.Mumpfield",
+        "position": "WR",
+        "team": "LA",
+        "targets": 32
+      },
+      {
         "player_id": "00-0039915",
         "name": "L.McConkey",
         "position": "WR",
@@ -969,6 +976,13 @@
         "targets": 28
       },
       {
+        "player_id": "00-0036244",
+        "name": "C.Parkinson",
+        "position": "TE",
+        "team": "LA",
+        "targets": 27
+      },
+      {
         "player_id": "00-0035719",
         "name": "D.Samuel",
         "position": "WR",
@@ -1001,13 +1015,6 @@
         "name": "J.Metchie",
         "position": "WR",
         "team": "CAR",
-        "targets": 27
-      },
-      {
-        "player_id": "00-0040590",
-        "name": "K.Mumpfield",
-        "position": "WR",
-        "team": "LA",
         "targets": 27
       },
       {
@@ -1067,13 +1074,6 @@
         "targets": 25
       },
       {
-        "player_id": "00-0036244",
-        "name": "C.Parkinson",
-        "position": "TE",
-        "team": "LA",
-        "targets": 25
-      },
-      {
         "player_id": "00-0041100",
         "name": "J.Cameron",
         "position": "WR",
@@ -1099,6 +1099,13 @@
         "name": "A.Jones",
         "position": "RB",
         "team": "MIN",
+        "targets": 24
+      },
+      {
+        "player_id": "00-0039738",
+        "name": "B.Corum",
+        "position": "RB",
+        "team": "LA",
         "targets": 24
       },
       {
@@ -1249,13 +1256,6 @@
         "targets": 22
       },
       {
-        "player_id": "00-0039738",
-        "name": "B.Corum",
-        "position": "RB",
-        "team": "LA",
-        "targets": 21
-      },
-      {
         "player_id": "00-0038120",
         "name": "B.Hall",
         "position": "RB",
@@ -1291,6 +1291,13 @@
         "targets": 21
       },
       {
+        "player_id": "00-0039811",
+        "name": "M.Lloyd",
+        "position": "RB",
+        "team": "GB",
+        "targets": 21
+      },
+      {
         "player_id": "00-0041029",
         "name": "J.Tyson",
         "position": "WR",
@@ -1302,13 +1309,6 @@
         "name": "M.Evans",
         "position": "TE",
         "team": "CAR",
-        "targets": 20
-      },
-      {
-        "player_id": "00-0039811",
-        "name": "M.Lloyd",
-        "position": "RB",
-        "team": "GB",
         "targets": 20
       },
       {
@@ -1330,6 +1330,13 @@
         "name": "C.Ridley",
         "position": "WR",
         "team": "TEN",
+        "targets": 19
+      },
+      {
+        "player_id": "00-0039074",
+        "name": "D.Allen",
+        "position": "TE",
+        "team": "LA",
         "targets": 19
       },
       {
@@ -1389,6 +1396,13 @@
         "targets": 18
       },
       {
+        "player_id": "00-0040009",
+        "name": "S.Williams",
+        "position": "WR",
+        "team": "GB",
+        "targets": 18
+      },
+      {
         "player_id": "00-0038977",
         "name": "T.Dell",
         "position": "WR",
@@ -1401,13 +1415,6 @@
         "position": "RB",
         "team": "TEN",
         "targets": 18
-      },
-      {
-        "player_id": "00-0039074",
-        "name": "D.Allen",
-        "position": "TE",
-        "team": "LA",
-        "targets": 17
       },
       {
         "player_id": "00-0038640",
@@ -1515,13 +1522,6 @@
         "targets": 15
       },
       {
-        "player_id": "00-0040009",
-        "name": "S.Williams",
-        "position": "WR",
-        "team": "GB",
-        "targets": 15
-      },
-      {
         "player_id": "00-0036849",
         "name": "T.Atwell",
         "position": "WR",
@@ -1576,6 +1576,13 @@
         "position": "WR",
         "team": "GB",
         "targets": 14
+      },
+      {
+        "player_id": "00-0037091",
+        "name": "B.Melton",
+        "position": "WR",
+        "team": "GB",
+        "targets": 13
       },
       {
         "player_id": "00-0038840",
@@ -1725,6 +1732,13 @@
         "targets": 11
       },
       {
+        "player_id": "00-0038685",
+        "name": "C.Brooks",
+        "position": "RB",
+        "team": "GB",
+        "targets": 11
+      },
+      {
         "player_id": "00-0035685",
         "name": "D.Montgomery",
         "position": "RB",
@@ -1795,13 +1809,6 @@
         "targets": 10
       },
       {
-        "player_id": "00-0037091",
-        "name": "B.Melton",
-        "position": "WR",
-        "team": "GB",
-        "targets": 10
-      },
-      {
         "player_id": "00-0036754",
         "name": "B.Wright",
         "position": "TE",
@@ -1851,6 +1858,13 @@
         "targets": 10
       },
       {
+        "player_id": "00-0040948",
+        "name": "J.Sturdivant",
+        "position": "WR",
+        "team": "GB",
+        "targets": 10
+      },
+      {
         "player_id": "00-0040879",
         "name": "M.Hibner",
         "position": "TE",
@@ -1890,13 +1904,6 @@
         "name": "J.Endries",
         "position": "TE",
         "team": "CIN",
-        "targets": 9
-      },
-      {
-        "player_id": "00-0040948",
-        "name": "J.Sturdivant",
-        "position": "WR",
-        "team": "GB",
         "targets": 9
       },
       {
@@ -2194,13 +2201,6 @@
         "targets": 6
       },
       {
-        "player_id": "00-0038685",
-        "name": "C.Brooks",
-        "position": "RB",
-        "team": "GB",
-        "targets": 6
-      },
-      {
         "player_id": "00-0038611",
         "name": "C.Rodriguez",
         "position": "RB",
@@ -2397,6 +2397,13 @@
         "targets": 5
       },
       {
+        "player_id": "00-0040142",
+        "name": "K.Johnson",
+        "position": "RB",
+        "team": "GB",
+        "targets": 5
+      },
+      {
         "player_id": "00-0040363",
         "name": "K.Latu",
         "position": "TE",
@@ -2565,6 +2572,13 @@
         "targets": 4
       },
       {
+        "player_id": "00-0038359",
+        "name": "X.Smith",
+        "position": "WR",
+        "team": "LA",
+        "targets": 4
+      },
+      {
         "player_id": "00-0032104",
         "name": "A.Abdullah",
         "position": "RB",
@@ -2614,13 +2628,6 @@
         "targets": 3
       },
       {
-        "player_id": "00-0040142",
-        "name": "K.Johnson",
-        "position": "RB",
-        "team": "GB",
-        "targets": 3
-      },
-      {
         "player_id": "00-0033376",
         "name": "P.Ricard",
         "position": "RB",
@@ -2653,13 +2660,6 @@
         "name": "T.Quitoriano",
         "position": "TE",
         "team": "ARI",
-        "targets": 3
-      },
-      {
-        "player_id": "00-0038359",
-        "name": "X.Smith",
-        "position": "WR",
-        "team": "LA",
         "targets": 3
       },
       {
@@ -3239,6 +3239,13 @@
         "carries": 158
       },
       {
+        "player_id": "00-0037840",
+        "name": "K.Williams",
+        "position": "RB",
+        "team": "LA",
+        "carries": 151
+      },
+      {
         "player_id": "00-0038542",
         "name": "Bi.Robinson",
         "position": "RB",
@@ -3253,13 +3260,6 @@
         "carries": 144
       },
       {
-        "player_id": "00-0037840",
-        "name": "K.Williams",
-        "position": "RB",
-        "team": "LA",
-        "carries": 139
-      },
-      {
         "player_id": "00-0040198",
         "name": "O.Gordon",
         "position": "RB",
@@ -3272,6 +3272,13 @@
         "position": "RB",
         "team": "LAC",
         "carries": 138
+      },
+      {
+        "player_id": "00-0039738",
+        "name": "B.Corum",
+        "position": "RB",
+        "team": "LA",
+        "carries": 135
       },
       {
         "player_id": "00-0037228",
@@ -3342,13 +3349,6 @@
         "position": "RB",
         "team": "HOU",
         "carries": 107
-      },
-      {
-        "player_id": "00-0039738",
-        "name": "B.Corum",
-        "position": "RB",
-        "team": "LA",
-        "carries": 103
       },
       {
         "player_id": "00-0037263",
@@ -3467,13 +3467,20 @@
         "name": "M.Lloyd",
         "position": "RB",
         "team": "GB",
-        "carries": 61
+        "carries": 62
       },
       {
         "player_id": "00-0040556",
         "name": "C.Kiner",
         "position": "RB",
         "team": "NE",
+        "carries": 60
+      },
+      {
+        "player_id": "00-0040142",
+        "name": "K.Johnson",
+        "position": "RB",
+        "team": "GB",
         "carries": 60
       },
       {
@@ -3524,13 +3531,6 @@
         "position": "RB",
         "team": "NO",
         "carries": 53
-      },
-      {
-        "player_id": "00-0040142",
-        "name": "K.Johnson",
-        "position": "RB",
-        "team": "GB",
-        "carries": 52
       },
       {
         "player_id": "00-0040734",
@@ -3750,6 +3750,13 @@
         "carries": 19
       },
       {
+        "player_id": "00-0038685",
+        "name": "C.Brooks",
+        "position": "RB",
+        "team": "GB",
+        "carries": 18
+      },
+      {
         "player_id": "00-0041326",
         "name": "C.Donaldson",
         "position": "RB",
@@ -3761,13 +3768,6 @@
         "name": "A.Dillon",
         "position": "RB",
         "team": "CAR",
-        "carries": 17
-      },
-      {
-        "player_id": "00-0038685",
-        "name": "C.Brooks",
-        "position": "RB",
-        "team": "GB",
         "carries": 17
       },
       {
@@ -3855,6 +3855,13 @@
         "carries": 10
       },
       {
+        "player_id": "00-0040009",
+        "name": "S.Williams",
+        "position": "WR",
+        "team": "GB",
+        "carries": 10
+      },
+      {
         "player_id": "00-0039344",
         "name": "J.Brooks",
         "position": "RB",
@@ -3894,13 +3901,6 @@
         "name": "L.Nichols",
         "position": "RB",
         "team": "PIT",
-        "carries": 8
-      },
-      {
-        "player_id": "00-0040009",
-        "name": "S.Williams",
-        "position": "WR",
-        "team": "GB",
         "carries": 8
       },
       {
@@ -4401,6 +4401,13 @@
         "carries": 2
       },
       {
+        "player_id": "00-0038359",
+        "name": "X.Smith",
+        "position": "WR",
+        "team": "LA",
+        "carries": 2
+      },
+      {
         "player_id": "00-0041051",
         "name": "Z.Thomas",
         "position": "WR",
@@ -4412,6 +4419,13 @@
         "name": "B.Bowers",
         "position": "TE",
         "team": "LV",
+        "carries": 1
+      },
+      {
+        "player_id": "00-0037091",
+        "name": "B.Melton",
+        "position": "WR",
+        "team": "GB",
         "carries": 1
       },
       {
@@ -4722,7 +4736,7 @@
         "name": "M.Golden",
         "position": "WR",
         "team": "GB",
-        "receptions": 58
+        "receptions": 59
       },
       {
         "player_id": "00-0037247",
@@ -4737,6 +4751,13 @@
         "position": "WR",
         "team": "BAL",
         "receptions": 57
+      },
+      {
+        "player_id": "00-0038124",
+        "name": "C.Watson",
+        "position": "WR",
+        "team": "GB",
+        "receptions": 56
       },
       {
         "player_id": "00-0037838",
@@ -4771,13 +4792,6 @@
         "name": "C.Brown",
         "position": "RB",
         "team": "CIN",
-        "receptions": 52
-      },
-      {
-        "player_id": "00-0038124",
-        "name": "C.Watson",
-        "position": "WR",
-        "team": "GB",
         "receptions": 52
       },
       {
@@ -4872,6 +4886,13 @@
         "receptions": 42
       },
       {
+        "player_id": "00-0037840",
+        "name": "K.Williams",
+        "position": "RB",
+        "team": "LA",
+        "receptions": 42
+      },
+      {
         "player_id": "00-0039066",
         "name": "M.Mayer",
         "position": "TE",
@@ -4942,6 +4963,13 @@
         "receptions": 40
       },
       {
+        "player_id": "00-0038996",
+        "name": "T.Kraft",
+        "position": "TE",
+        "team": "GB",
+        "receptions": 40
+      },
+      {
         "player_id": "00-0039880",
         "name": "M.Washington",
         "position": "WR",
@@ -4977,13 +5005,6 @@
         "receptions": 38
       },
       {
-        "player_id": "00-0037840",
-        "name": "K.Williams",
-        "position": "RB",
-        "team": "LA",
-        "receptions": 38
-      },
-      {
         "player_id": "00-0040867",
         "name": "M.Lemon",
         "position": "WR",
@@ -5009,13 +5030,6 @@
         "name": "D.Schultz",
         "position": "TE",
         "team": "HOU",
-        "receptions": 37
-      },
-      {
-        "player_id": "00-0038996",
-        "name": "T.Kraft",
-        "position": "TE",
-        "team": "GB",
         "receptions": 37
       },
       {
@@ -5180,6 +5194,13 @@
         "receptions": 32
       },
       {
+        "player_id": "00-0033110",
+        "name": "T.Higbee",
+        "position": "TE",
+        "team": "LA",
+        "receptions": 32
+      },
+      {
         "player_id": "00-0036555",
         "name": "C.Hubbard",
         "position": "RB",
@@ -5205,13 +5226,6 @@
         "name": "D.Smith",
         "position": "WR",
         "team": "PHI",
-        "receptions": 31
-      },
-      {
-        "player_id": "00-0033110",
-        "name": "T.Higbee",
-        "position": "TE",
-        "team": "LA",
         "receptions": 31
       },
       {
@@ -5474,6 +5488,13 @@
         "receptions": 23
       },
       {
+        "player_id": "00-0036244",
+        "name": "C.Parkinson",
+        "position": "TE",
+        "team": "LA",
+        "receptions": 22
+      },
+      {
         "player_id": "00-0035719",
         "name": "D.Samuel",
         "position": "WR",
@@ -5548,13 +5569,6 @@
         "name": "B.Hall",
         "position": "RB",
         "team": "NYJ",
-        "receptions": 20
-      },
-      {
-        "player_id": "00-0036244",
-        "name": "C.Parkinson",
-        "position": "TE",
-        "team": "LA",
         "receptions": 20
       },
       {
@@ -5691,6 +5705,13 @@
         "receptions": 18
       },
       {
+        "player_id": "00-0040590",
+        "name": "K.Mumpfield",
+        "position": "WR",
+        "team": "LA",
+        "receptions": 18
+      },
+      {
         "player_id": "00-0040715",
         "name": "C.Skattebo",
         "position": "RB",
@@ -5723,6 +5744,13 @@
         "name": "M.Evans",
         "position": "TE",
         "team": "CAR",
+        "receptions": 17
+      },
+      {
+        "player_id": "00-0039811",
+        "name": "M.Lloyd",
+        "position": "RB",
+        "team": "GB",
         "receptions": 17
       },
       {
@@ -5796,13 +5824,6 @@
         "receptions": 16
       },
       {
-        "player_id": "00-0039811",
-        "name": "M.Lloyd",
-        "position": "RB",
-        "team": "GB",
-        "receptions": 16
-      },
-      {
         "player_id": "00-0040134",
         "name": "P.Bryant",
         "position": "WR",
@@ -5843,6 +5864,20 @@
         "position": "RB",
         "team": "HOU",
         "receptions": 16
+      },
+      {
+        "player_id": "00-0039738",
+        "name": "B.Corum",
+        "position": "RB",
+        "team": "LA",
+        "receptions": 15
+      },
+      {
+        "player_id": "00-0039074",
+        "name": "D.Allen",
+        "position": "TE",
+        "team": "LA",
+        "receptions": 15
       },
       {
         "player_id": "00-0041100",
@@ -5894,13 +5929,6 @@
         "receptions": 14
       },
       {
-        "player_id": "00-0040590",
-        "name": "K.Mumpfield",
-        "position": "WR",
-        "team": "LA",
-        "receptions": 14
-      },
-      {
         "player_id": "00-0039391",
         "name": "K.Vidal",
         "position": "RB",
@@ -5922,6 +5950,13 @@
         "receptions": 14
       },
       {
+        "player_id": "00-0040009",
+        "name": "S.Williams",
+        "position": "WR",
+        "team": "GB",
+        "receptions": 14
+      },
+      {
         "player_id": "00-0036973",
         "name": "T.Etienne",
         "position": "RB",
@@ -5929,24 +5964,10 @@
         "receptions": 14
       },
       {
-        "player_id": "00-0039738",
-        "name": "B.Corum",
-        "position": "RB",
-        "team": "LA",
-        "receptions": 13
-      },
-      {
         "player_id": "00-0041525",
         "name": "C.Bell",
         "position": "WR",
         "team": "MIA",
-        "receptions": 13
-      },
-      {
-        "player_id": "00-0039074",
-        "name": "D.Allen",
-        "position": "TE",
-        "team": "LA",
         "receptions": 13
       },
       {
@@ -5975,13 +5996,6 @@
         "name": "O.Hampton",
         "position": "RB",
         "team": "LAC",
-        "receptions": 13
-      },
-      {
-        "player_id": "00-0040009",
-        "name": "S.Williams",
-        "position": "WR",
-        "team": "GB",
         "receptions": 13
       },
       {
@@ -6293,6 +6307,13 @@
         "receptions": 8
       },
       {
+        "player_id": "00-0038685",
+        "name": "C.Brooks",
+        "position": "RB",
+        "team": "GB",
+        "receptions": 8
+      },
+      {
         "player_id": "00-0041326",
         "name": "C.Donaldson",
         "position": "RB",
@@ -6367,6 +6388,13 @@
         "name": "A.Trautman",
         "position": "TE",
         "team": "DEN",
+        "receptions": 7
+      },
+      {
+        "player_id": "00-0037091",
+        "name": "B.Melton",
+        "position": "WR",
+        "team": "GB",
         "receptions": 7
       },
       {
@@ -6587,13 +6615,6 @@
         "receptions": 5
       },
       {
-        "player_id": "00-0037091",
-        "name": "B.Melton",
-        "position": "WR",
-        "team": "GB",
-        "receptions": 5
-      },
-      {
         "player_id": "00-0039912",
         "name": "B.Sinnott",
         "position": "TE",
@@ -6808,13 +6829,6 @@
         "name": "B.Whiteheart",
         "position": "TE",
         "team": "CLE",
-        "receptions": 4
-      },
-      {
-        "player_id": "00-0038685",
-        "name": "C.Brooks",
-        "position": "RB",
-        "team": "GB",
         "receptions": 4
       },
       {
@@ -7154,6 +7168,13 @@
         "receptions": 3
       },
       {
+        "player_id": "00-0038359",
+        "name": "X.Smith",
+        "position": "WR",
+        "team": "LA",
+        "receptions": 3
+      },
+      {
         "player_id": "00-0030061",
         "name": "Z.Ertz",
         "position": "TE",
@@ -7301,6 +7322,13 @@
         "receptions": 2
       },
       {
+        "player_id": "00-0040142",
+        "name": "K.Johnson",
+        "position": "RB",
+        "team": "GB",
+        "receptions": 2
+      },
+      {
         "player_id": "00-0040363",
         "name": "K.Latu",
         "position": "TE",
@@ -7354,13 +7382,6 @@
         "name": "X.Legette",
         "position": "WR",
         "team": "CAR",
-        "receptions": 2
-      },
-      {
-        "player_id": "00-0038359",
-        "name": "X.Smith",
-        "position": "WR",
-        "team": "LA",
         "receptions": 2
       },
       {
@@ -7564,13 +7585,6 @@
         "name": "K.Johnson",
         "position": "WR",
         "team": "TB",
-        "receptions": 1
-      },
-      {
-        "player_id": "00-0040142",
-        "name": "K.Johnson",
-        "position": "RB",
-        "team": "GB",
         "receptions": 1
       },
       {
@@ -7839,7 +7853,7 @@
         "name": "C.Watson",
         "position": "WR",
         "team": "GB",
-        "receiving_yards": 916
+        "receiving_yards": 981
       },
       {
         "player_id": "00-0036900",
@@ -7847,6 +7861,13 @@
         "position": "WR",
         "team": "CIN",
         "receiving_yards": 909
+      },
+      {
+        "player_id": "00-0040667",
+        "name": "M.Golden",
+        "position": "WR",
+        "team": "GB",
+        "receiving_yards": 892
       },
       {
         "player_id": "00-0036410",
@@ -7861,13 +7882,6 @@
         "position": "WR",
         "team": "NO",
         "receiving_yards": 866
-      },
-      {
-        "player_id": "00-0040667",
-        "name": "M.Golden",
-        "position": "WR",
-        "team": "GB",
-        "receiving_yards": 853
       },
       {
         "player_id": "00-0037238",
@@ -8227,6 +8241,13 @@
         "receiving_yards": 395
       },
       {
+        "player_id": "00-0038996",
+        "name": "T.Kraft",
+        "position": "TE",
+        "team": "GB",
+        "receiving_yards": 394
+      },
+      {
         "player_id": "00-0040126",
         "name": "C.Loveland",
         "position": "TE",
@@ -8274,13 +8295,6 @@
         "position": "WR",
         "team": "NYG",
         "receiving_yards": 375
-      },
-      {
-        "player_id": "00-0038996",
-        "name": "T.Kraft",
-        "position": "TE",
-        "team": "GB",
-        "receiving_yards": 370
       },
       {
         "player_id": "00-0031610",
@@ -8388,6 +8402,13 @@
         "receiving_yards": 321
       },
       {
+        "player_id": "00-0033110",
+        "name": "T.Higbee",
+        "position": "TE",
+        "team": "LA",
+        "receiving_yards": 318
+      },
+      {
         "player_id": "00-0040170",
         "name": "E.Ayomanor",
         "position": "WR",
@@ -8416,6 +8437,13 @@
         "receiving_yards": 315
       },
       {
+        "player_id": "00-0040590",
+        "name": "K.Mumpfield",
+        "position": "WR",
+        "team": "LA",
+        "receiving_yards": 312
+      },
+      {
         "player_id": "00-0036894",
         "name": "P.Freiermuth",
         "position": "TE",
@@ -8434,13 +8462,6 @@
         "name": "K.Raymond",
         "position": "WR",
         "team": "CHI",
-        "receiving_yards": 304
-      },
-      {
-        "player_id": "00-0033110",
-        "name": "T.Higbee",
-        "position": "TE",
-        "team": "LA",
         "receiving_yards": 304
       },
       {
@@ -8477,6 +8498,13 @@
         "position": "WR",
         "team": "WAS",
         "receiving_yards": 290
+      },
+      {
+        "player_id": "00-0037840",
+        "name": "K.Williams",
+        "position": "RB",
+        "team": "LA",
+        "receiving_yards": 286
       },
       {
         "player_id": "00-0038393",
@@ -8577,13 +8605,6 @@
         "receiving_yards": 268
       },
       {
-        "player_id": "00-0037840",
-        "name": "K.Williams",
-        "position": "RB",
-        "team": "LA",
-        "receiving_yards": 267
-      },
-      {
         "player_id": "00-0034348",
         "name": "C.Sutton",
         "position": "WR",
@@ -8651,13 +8672,6 @@
         "name": "E.Engram",
         "position": "TE",
         "team": "DEN",
-        "receiving_yards": 243
-      },
-      {
-        "player_id": "00-0040590",
-        "name": "K.Mumpfield",
-        "position": "WR",
-        "team": "LA",
         "receiving_yards": 243
       },
       {
@@ -9025,6 +9039,20 @@
         "receiving_yards": 144
       },
       {
+        "player_id": "00-0039738",
+        "name": "B.Corum",
+        "position": "RB",
+        "team": "LA",
+        "receiving_yards": 139
+      },
+      {
+        "player_id": "00-0040009",
+        "name": "S.Williams",
+        "position": "WR",
+        "team": "GB",
+        "receiving_yards": 139
+      },
+      {
         "player_id": "00-0039361",
         "name": "B.Irving",
         "position": "RB",
@@ -9043,13 +9071,6 @@
         "name": "J.Ferguson",
         "position": "TE",
         "team": "DAL",
-        "receiving_yards": 136
-      },
-      {
-        "player_id": "00-0040009",
-        "name": "S.Williams",
-        "position": "WR",
-        "team": "GB",
         "receiving_yards": 136
       },
       {
@@ -9120,14 +9141,14 @@
         "name": "C.Parkinson",
         "position": "TE",
         "team": "LA",
-        "receiving_yards": 127
+        "receiving_yards": 126
       },
       {
-        "player_id": "00-0039738",
-        "name": "B.Corum",
-        "position": "RB",
+        "player_id": "00-0039074",
+        "name": "D.Allen",
+        "position": "TE",
         "team": "LA",
-        "receiving_yards": 118
+        "receiving_yards": 124
       },
       {
         "player_id": "00-0039794",
@@ -9207,13 +9228,6 @@
         "receiving_yards": 113
       },
       {
-        "player_id": "00-0039074",
-        "name": "D.Allen",
-        "position": "TE",
-        "team": "LA",
-        "receiving_yards": 110
-      },
-      {
         "player_id": "00-0041051",
         "name": "Z.Thomas",
         "position": "WR",
@@ -9256,18 +9270,18 @@
         "receiving_yards": 106
       },
       {
+        "player_id": "00-0039811",
+        "name": "M.Lloyd",
+        "position": "RB",
+        "team": "GB",
+        "receiving_yards": 106
+      },
+      {
         "player_id": "00-0032764",
         "name": "D.Henry",
         "position": "RB",
         "team": "BAL",
         "receiving_yards": 102
-      },
-      {
-        "player_id": "00-0039811",
-        "name": "M.Lloyd",
-        "position": "RB",
-        "team": "GB",
-        "receiving_yards": 100
       },
       {
         "player_id": "00-0039868",
@@ -9732,6 +9746,13 @@
         "receiving_yards": 55
       },
       {
+        "player_id": "00-0037091",
+        "name": "B.Melton",
+        "position": "WR",
+        "team": "GB",
+        "receiving_yards": 54
+      },
+      {
         "player_id": "00-0041070",
         "name": "R.Virgil",
         "position": "WR",
@@ -9809,6 +9830,13 @@
         "receiving_yards": 48
       },
       {
+        "player_id": "00-0038685",
+        "name": "C.Brooks",
+        "position": "RB",
+        "team": "GB",
+        "receiving_yards": 48
+      },
+      {
         "player_id": "00-0037805",
         "name": "J.Ruckert",
         "position": "TE",
@@ -9870,6 +9898,13 @@
         "position": "WR",
         "team": "NYJ",
         "receiving_yards": 46
+      },
+      {
+        "player_id": "00-0038359",
+        "name": "X.Smith",
+        "position": "WR",
+        "team": "LA",
+        "receiving_yards": 44
       },
       {
         "player_id": "00-0039344",
@@ -9953,13 +9988,6 @@
         "name": "S.Fehoko",
         "position": "WR",
         "team": "ARI",
-        "receiving_yards": 40
-      },
-      {
-        "player_id": "00-0038359",
-        "name": "X.Smith",
-        "position": "WR",
-        "team": "LA",
         "receiving_yards": 40
       },
       {
@@ -10061,13 +10089,6 @@
         "receiving_yards": 35
       },
       {
-        "player_id": "00-0037091",
-        "name": "B.Melton",
-        "position": "WR",
-        "team": "GB",
-        "receiving_yards": 34
-      },
-      {
         "player_id": "00-0040598",
         "name": "M.Redman",
         "position": "TE",
@@ -10166,6 +10187,13 @@
         "receiving_yards": 30
       },
       {
+        "player_id": "00-0040142",
+        "name": "K.Johnson",
+        "position": "RB",
+        "team": "GB",
+        "receiving_yards": 29
+      },
+      {
         "player_id": "00-0034270",
         "name": "T.Conklin",
         "position": "TE",
@@ -10199,13 +10227,6 @@
         "position": "WR",
         "team": "NYJ",
         "receiving_yards": 27
-      },
-      {
-        "player_id": "00-0038685",
-        "name": "C.Brooks",
-        "position": "RB",
-        "team": "GB",
-        "receiving_yards": 26
       },
       {
         "player_id": "00-0041041",
@@ -10541,13 +10562,6 @@
         "name": "A.Estime",
         "position": "RB",
         "team": "NO",
-        "receiving_yards": 10
-      },
-      {
-        "player_id": "00-0040142",
-        "name": "K.Johnson",
-        "position": "RB",
-        "team": "GB",
         "receiving_yards": 10
       },
       {
@@ -11057,11 +11071,25 @@
         "rushing_yards": 738
       },
       {
+        "player_id": "00-0039738",
+        "name": "B.Corum",
+        "position": "RB",
+        "team": "LA",
+        "rushing_yards": 731
+      },
+      {
         "player_id": "00-0039794",
         "name": "B.Allen",
         "position": "RB",
         "team": "NYJ",
         "rushing_yards": 713
+      },
+      {
+        "player_id": "00-0037840",
+        "name": "K.Williams",
+        "position": "RB",
+        "team": "LA",
+        "rushing_yards": 662
       },
       {
         "player_id": "00-0040719",
@@ -11076,13 +11104,6 @@
         "position": "RB",
         "team": "CHI",
         "rushing_yards": 627
-      },
-      {
-        "player_id": "00-0037840",
-        "name": "K.Williams",
-        "position": "RB",
-        "team": "LA",
-        "rushing_yards": 616
       },
       {
         "player_id": "00-0040198",
@@ -11111,13 +11132,6 @@
         "position": "RB",
         "team": "MIN",
         "rushing_yards": 551
-      },
-      {
-        "player_id": "00-0039738",
-        "name": "B.Corum",
-        "position": "RB",
-        "team": "LA",
-        "rushing_yards": 547
       },
       {
         "player_id": "00-0040715",
@@ -11302,6 +11316,13 @@
         "rushing_yards": 245
       },
       {
+        "player_id": "00-0040142",
+        "name": "K.Johnson",
+        "position": "RB",
+        "team": "GB",
+        "rushing_yards": 227
+      },
+      {
         "player_id": "00-0037157",
         "name": "Z.Knight",
         "position": "RB",
@@ -11328,13 +11349,6 @@
         "position": "RB",
         "team": "PIT",
         "rushing_yards": 215
-      },
-      {
-        "player_id": "00-0040142",
-        "name": "K.Johnson",
-        "position": "RB",
-        "team": "GB",
-        "rushing_yards": 214
       },
       {
         "player_id": "00-0037746",
@@ -11386,6 +11400,13 @@
         "rushing_yards": 182
       },
       {
+        "player_id": "00-0039811",
+        "name": "M.Lloyd",
+        "position": "RB",
+        "team": "GB",
+        "rushing_yards": 172
+      },
+      {
         "player_id": "00-0038542",
         "name": "B.Robinson",
         "position": "RB",
@@ -11404,13 +11425,6 @@
         "name": "A.Kamara",
         "position": "RB",
         "team": "NO",
-        "rushing_yards": 162
-      },
-      {
-        "player_id": "00-0039811",
-        "name": "M.Lloyd",
-        "position": "RB",
-        "team": "GB",
         "rushing_yards": 162
       },
       {
@@ -11554,6 +11568,13 @@
         "rushing_yards": 79
       },
       {
+        "player_id": "00-0038685",
+        "name": "C.Brooks",
+        "position": "RB",
+        "team": "GB",
+        "rushing_yards": 75
+      },
+      {
         "player_id": "00-0038794",
         "name": "J.McLaughlin",
         "position": "RB",
@@ -11561,18 +11582,18 @@
         "rushing_yards": 72
       },
       {
-        "player_id": "00-0038685",
-        "name": "C.Brooks",
-        "position": "RB",
-        "team": "GB",
-        "rushing_yards": 71
-      },
-      {
         "player_id": "00-0039746",
         "name": "W.Shipley",
         "position": "RB",
         "team": "PHI",
         "rushing_yards": 66
+      },
+      {
+        "player_id": "00-0040009",
+        "name": "S.Williams",
+        "position": "WR",
+        "team": "GB",
+        "rushing_yards": 62
       },
       {
         "player_id": "00-0037801",
@@ -11656,13 +11677,6 @@
         "name": "I.Davis",
         "position": "RB",
         "team": "NYJ",
-        "rushing_yards": 44
-      },
-      {
-        "player_id": "00-0040009",
-        "name": "S.Williams",
-        "position": "WR",
-        "team": "GB",
         "rushing_yards": 44
       },
       {
@@ -12065,6 +12079,13 @@
         "rushing_yards": 11
       },
       {
+        "player_id": "00-0038359",
+        "name": "X.Smith",
+        "position": "WR",
+        "team": "LA",
+        "rushing_yards": 11
+      },
+      {
         "player_id": "00-0036963",
         "name": "A.St. Brown",
         "position": "WR",
@@ -12252,6 +12273,13 @@
         "position": "TE",
         "team": "ARI",
         "rushing_yards": 4
+      },
+      {
+        "player_id": "00-0037091",
+        "name": "B.Melton",
+        "position": "WR",
+        "team": "GB",
+        "rushing_yards": 3
       },
       {
         "player_id": "00-0038046",
@@ -12505,7 +12533,7 @@
         "name": "C.Watson",
         "position": "WR",
         "team": "GB",
-        "receiving_tds": 7
+        "receiving_tds": 8
       },
       {
         "player_id": "00-0033288",
@@ -15709,17 +15737,24 @@
         "rushing_tds": 7
       },
       {
-        "player_id": "00-0041496",
-        "name": "J.Coleman",
-        "position": "RB",
-        "team": "DEN",
-        "rushing_tds": 6
-      },
-      {
         "player_id": "00-0037840",
         "name": "K.Williams",
         "position": "RB",
         "team": "LA",
+        "rushing_tds": 7
+      },
+      {
+        "player_id": "00-0039738",
+        "name": "B.Corum",
+        "position": "RB",
+        "team": "LA",
+        "rushing_tds": 6
+      },
+      {
+        "player_id": "00-0041496",
+        "name": "J.Coleman",
+        "position": "RB",
+        "team": "DEN",
         "rushing_tds": 6
       },
       {
@@ -15728,13 +15763,6 @@
         "position": "RB",
         "team": "TEN",
         "rushing_tds": 6
-      },
-      {
-        "player_id": "00-0039738",
-        "name": "B.Corum",
-        "position": "RB",
-        "team": "LA",
-        "rushing_tds": 5
       },
       {
         "player_id": "00-0040719",
@@ -16259,6 +16287,13 @@
         "name": "B.Brown",
         "position": "WR",
         "team": "NO",
+        "rushing_tds": 0
+      },
+      {
+        "player_id": "00-0037091",
+        "name": "B.Melton",
+        "position": "WR",
+        "team": "GB",
         "rushing_tds": 0
       },
       {
@@ -17088,6 +17123,13 @@
         "rushing_tds": 0
       },
       {
+        "player_id": "00-0038359",
+        "name": "X.Smith",
+        "position": "WR",
+        "team": "LA",
+        "rushing_tds": 0
+      },
+      {
         "player_id": "00-0041044",
         "name": "Z.Branch",
         "position": "WR",
@@ -17181,9 +17223,9 @@
         "name": "M.Golden",
         "position": "WR",
         "team": "GB",
-        "red_zone_targets": 17,
-        "team_rz_targets": 51,
-        "rz_target_share": 0.3333
+        "red_zone_targets": 18,
+        "team_rz_targets": 53,
+        "rz_target_share": 0.3396
       },
       {
         "player_id": "00-0038606",
@@ -17326,8 +17368,8 @@
         "position": "WR",
         "team": "LA",
         "red_zone_targets": 12,
-        "team_rz_targets": 54,
-        "rz_target_share": 0.2222
+        "team_rz_targets": 55,
+        "rz_target_share": 0.2182
       },
       {
         "player_id": "00-0036322",
@@ -17425,8 +17467,8 @@
         "position": "TE",
         "team": "GB",
         "red_zone_targets": 10,
-        "team_rz_targets": 51,
-        "rz_target_share": 0.1961
+        "team_rz_targets": 53,
+        "rz_target_share": 0.1887
       },
       {
         "player_id": "00-0038117",
@@ -17560,8 +17602,17 @@
         "position": "TE",
         "team": "LA",
         "red_zone_targets": 8,
-        "team_rz_targets": 54,
-        "rz_target_share": 0.1481
+        "team_rz_targets": 55,
+        "rz_target_share": 0.1455
+      },
+      {
+        "player_id": "00-0038124",
+        "name": "C.Watson",
+        "position": "WR",
+        "team": "GB",
+        "red_zone_targets": 8,
+        "team_rz_targets": 53,
+        "rz_target_share": 0.1509
       },
       {
         "player_id": "00-0038933",
@@ -17609,6 +17660,15 @@
         "rz_target_share": 0.1739
       },
       {
+        "player_id": "00-0037840",
+        "name": "K.Williams",
+        "position": "RB",
+        "team": "LA",
+        "red_zone_targets": 8,
+        "team_rz_targets": 55,
+        "rz_target_share": 0.1455
+      },
+      {
         "player_id": "00-0031408",
         "name": "M.Evans",
         "position": "WR",
@@ -17636,15 +17696,6 @@
         "rz_target_share": 0.1273
       },
       {
-        "player_id": "00-0038124",
-        "name": "C.Watson",
-        "position": "WR",
-        "team": "GB",
-        "red_zone_targets": 7,
-        "team_rz_targets": 51,
-        "rz_target_share": 0.1373
-      },
-      {
         "player_id": "00-0035891",
         "name": "C.White",
         "position": "WR",
@@ -17659,8 +17710,8 @@
         "position": "WR",
         "team": "LA",
         "red_zone_targets": 7,
-        "team_rz_targets": 54,
-        "rz_target_share": 0.1296
+        "team_rz_targets": 55,
+        "rz_target_share": 0.1273
       },
       {
         "player_id": "00-0038558",
@@ -17742,15 +17793,6 @@
         "red_zone_targets": 7,
         "team_rz_targets": 73,
         "rz_target_share": 0.0959
-      },
-      {
-        "player_id": "00-0037840",
-        "name": "K.Williams",
-        "position": "RB",
-        "team": "LA",
-        "red_zone_targets": 7,
-        "team_rz_targets": 54,
-        "rz_target_share": 0.1296
       },
       {
         "player_id": "00-0034829",
@@ -18064,8 +18106,8 @@
         "position": "TE",
         "team": "LA",
         "red_zone_targets": 5,
-        "team_rz_targets": 54,
-        "rz_target_share": 0.0926
+        "team_rz_targets": 55,
+        "rz_target_share": 0.0909
       },
       {
         "player_id": "00-0035689",
@@ -18127,8 +18169,8 @@
         "position": "RB",
         "team": "GB",
         "red_zone_targets": 5,
-        "team_rz_targets": 51,
-        "rz_target_share": 0.098
+        "team_rz_targets": 53,
+        "rz_target_share": 0.0943
       },
       {
         "player_id": "00-0030279",
@@ -18163,8 +18205,8 @@
         "position": "WR",
         "team": "GB",
         "red_zone_targets": 5,
-        "team_rz_targets": 51,
-        "rz_target_share": 0.098
+        "team_rz_targets": 53,
+        "rz_target_share": 0.0943
       },
       {
         "player_id": "00-0033110",
@@ -18172,8 +18214,8 @@
         "position": "TE",
         "team": "LA",
         "red_zone_targets": 5,
-        "team_rz_targets": 54,
-        "rz_target_share": 0.0926
+        "team_rz_targets": 55,
+        "rz_target_share": 0.0909
       },
       {
         "player_id": "00-0030506",
@@ -18217,8 +18259,8 @@
         "position": "RB",
         "team": "LA",
         "red_zone_targets": 4,
-        "team_rz_targets": 54,
-        "rz_target_share": 0.0741
+        "team_rz_targets": 55,
+        "rz_target_share": 0.0727
       },
       {
         "player_id": "00-0041067",
@@ -18712,8 +18754,8 @@
         "position": "WR",
         "team": "LA",
         "red_zone_targets": 3,
-        "team_rz_targets": 54,
-        "rz_target_share": 0.0556
+        "team_rz_targets": 55,
+        "rz_target_share": 0.0545
       },
       {
         "player_id": "00-0041032",
@@ -18739,8 +18781,8 @@
         "position": "RB",
         "team": "GB",
         "red_zone_targets": 3,
-        "team_rz_targets": 51,
-        "rz_target_share": 0.0588
+        "team_rz_targets": 53,
+        "rz_target_share": 0.0566
       },
       {
         "player_id": "00-0039066",
@@ -19414,8 +19456,8 @@
         "position": "WR",
         "team": "LA",
         "red_zone_targets": 1,
-        "team_rz_targets": 54,
-        "rz_target_share": 0.0185
+        "team_rz_targets": 55,
+        "rz_target_share": 0.0182
       },
       {
         "player_id": "00-0040705",
@@ -19693,8 +19735,8 @@
         "position": "WR",
         "team": "GB",
         "red_zone_targets": 1,
-        "team_rz_targets": 51,
-        "rz_target_share": 0.0196
+        "team_rz_targets": 53,
+        "rz_target_share": 0.0189
       },
       {
         "player_id": "00-0040265",
@@ -19711,8 +19753,8 @@
         "position": "TE",
         "team": "GB",
         "red_zone_targets": 1,
-        "team_rz_targets": 51,
-        "rz_target_share": 0.0196
+        "team_rz_targets": 53,
+        "rz_target_share": 0.0189
       },
       {
         "player_id": "00-0037666",
@@ -19909,8 +19951,8 @@
         "position": "RB",
         "team": "GB",
         "red_zone_targets": 1,
-        "team_rz_targets": 51,
-        "rz_target_share": 0.0196
+        "team_rz_targets": 53,
+        "rz_target_share": 0.0189
       },
       {
         "player_id": "00-0038544",
@@ -19963,8 +20005,8 @@
         "position": "WR",
         "team": "GB",
         "red_zone_targets": 1,
-        "team_rz_targets": 51,
-        "rz_target_share": 0.0196
+        "team_rz_targets": 53,
+        "rz_target_share": 0.0189
       },
       {
         "player_id": "00-0034270",
@@ -19990,8 +20032,8 @@
         "position": "TE",
         "team": "LA",
         "red_zone_targets": 1,
-        "team_rz_targets": 54,
-        "rz_target_share": 0.0185
+        "team_rz_targets": 55,
+        "rz_target_share": 0.0182
       },
       {
         "player_id": "00-0040734",
@@ -20053,8 +20095,8 @@
         "position": "WR",
         "team": "LA",
         "red_zone_targets": 1,
-        "team_rz_targets": 54,
-        "rz_target_share": 0.0185
+        "team_rz_targets": 55,
+        "rz_target_share": 0.0182
       },
       {
         "player_id": "00-0030061",
@@ -20152,6 +20194,13 @@
         "red_zone_carries": 31
       },
       {
+        "player_id": "00-0037840",
+        "name": "K.Williams",
+        "position": "RB",
+        "team": "LA",
+        "red_zone_carries": 29
+      },
+      {
         "player_id": "00-0040122",
         "name": "A.Jeanty",
         "position": "RB",
@@ -20166,13 +20215,6 @@
         "red_zone_carries": 27
       },
       {
-        "player_id": "00-0037840",
-        "name": "K.Williams",
-        "position": "RB",
-        "team": "LA",
-        "red_zone_carries": 25
-      },
-      {
         "player_id": "00-0038542",
         "name": "Bi.Robinson",
         "position": "RB",
@@ -20185,6 +20227,13 @@
         "position": "RB",
         "team": "LAC",
         "red_zone_carries": 23
+      },
+      {
+        "player_id": "00-0039738",
+        "name": "B.Corum",
+        "position": "RB",
+        "team": "LA",
+        "red_zone_carries": 22
       },
       {
         "player_id": "00-0040784",
@@ -20226,13 +20275,6 @@
         "name": "A.Jones",
         "position": "RB",
         "team": "MIN",
-        "red_zone_carries": 17
-      },
-      {
-        "player_id": "00-0039738",
-        "name": "B.Corum",
-        "position": "RB",
-        "team": "LA",
         "red_zone_carries": 17
       },
       {
@@ -20432,6 +20474,13 @@
         "red_zone_carries": 8
       },
       {
+        "player_id": "00-0038685",
+        "name": "C.Brooks",
+        "position": "RB",
+        "team": "GB",
+        "red_zone_carries": 8
+      },
+      {
         "player_id": "00-0040556",
         "name": "C.Kiner",
         "position": "RB",
@@ -20458,13 +20507,6 @@
         "position": "RB",
         "team": "NO",
         "red_zone_carries": 8
-      },
-      {
-        "player_id": "00-0038685",
-        "name": "C.Brooks",
-        "position": "RB",
-        "team": "GB",
-        "red_zone_carries": 7
       },
       {
         "player_id": "00-0039040",
@@ -20551,6 +20593,13 @@
         "red_zone_carries": 5
       },
       {
+        "player_id": "00-0040142",
+        "name": "K.Johnson",
+        "position": "RB",
+        "team": "GB",
+        "red_zone_carries": 5
+      },
+      {
         "player_id": "00-0038454",
         "name": "K.Mitchell",
         "position": "RB",
@@ -20590,13 +20639,6 @@
         "name": "K.Concepcion",
         "position": "WR",
         "team": "CLE",
-        "red_zone_carries": 4
-      },
-      {
-        "player_id": "00-0040142",
-        "name": "K.Johnson",
-        "position": "RB",
-        "team": "GB",
         "red_zone_carries": 4
       },
       {
@@ -21006,6 +21048,13 @@
         "red_zone_carries": 1
       },
       {
+        "player_id": "00-0038359",
+        "name": "X.Smith",
+        "position": "WR",
+        "team": "LA",
+        "red_zone_carries": 1
+      },
+      {
         "player_id": "00-0039064",
         "name": "Z.Flowers",
         "position": "WR",
@@ -21218,6 +21267,13 @@
         "red_zone_receptions": 6
       },
       {
+        "player_id": "00-0038124",
+        "name": "C.Watson",
+        "position": "WR",
+        "team": "GB",
+        "red_zone_receptions": 6
+      },
+      {
         "player_id": "00-0035719",
         "name": "D.Samuel",
         "position": "WR",
@@ -21334,13 +21390,6 @@
         "name": "B.Strange",
         "position": "TE",
         "team": "JAX",
-        "red_zone_receptions": 5
-      },
-      {
-        "player_id": "00-0038124",
-        "name": "C.Watson",
-        "position": "WR",
-        "team": "GB",
         "red_zone_receptions": 5
       },
       {
@@ -23698,6 +23747,13 @@
         "red_zone_receiving_yards": 33
       },
       {
+        "player_id": "00-0038124",
+        "name": "C.Watson",
+        "position": "WR",
+        "team": "GB",
+        "red_zone_receiving_yards": 33
+      },
+      {
         "player_id": "00-0040729",
         "name": "J.Bech",
         "position": "WR",
@@ -23828,13 +23884,6 @@
         "name": "A.Mitchell",
         "position": "WR",
         "team": "NYJ",
-        "red_zone_receiving_yards": 27
-      },
-      {
-        "player_id": "00-0038124",
-        "name": "C.Watson",
-        "position": "WR",
-        "team": "GB",
         "red_zone_receiving_yards": 27
       },
       {
@@ -25639,6 +25688,13 @@
         "red_zone_receiving_tds": 5
       },
       {
+        "player_id": "00-0038124",
+        "name": "C.Watson",
+        "position": "WR",
+        "team": "GB",
+        "red_zone_receiving_tds": 4
+      },
+      {
         "player_id": "00-0038041",
         "name": "J.Ferguson",
         "position": "TE",
@@ -25720,13 +25776,6 @@
         "name": "C.Loveland",
         "position": "TE",
         "team": "CHI",
-        "red_zone_receiving_tds": 3
-      },
-      {
-        "player_id": "00-0038124",
-        "name": "C.Watson",
-        "position": "WR",
-        "team": "GB",
         "red_zone_receiving_tds": 3
       },
       {
@@ -27895,6 +27944,13 @@
         "red_zone_rushing_yards": 104
       },
       {
+        "player_id": "00-0037840",
+        "name": "K.Williams",
+        "position": "RB",
+        "team": "LA",
+        "red_zone_rushing_yards": 100
+      },
+      {
         "player_id": "00-0036997",
         "name": "J.Williams",
         "position": "RB",
@@ -27916,13 +27972,6 @@
         "red_zone_rushing_yards": 85
       },
       {
-        "player_id": "00-0037840",
-        "name": "K.Williams",
-        "position": "RB",
-        "team": "LA",
-        "red_zone_rushing_yards": 85
-      },
-      {
         "player_id": "00-0035261",
         "name": "T.Pollard",
         "position": "RB",
@@ -27935,6 +27984,13 @@
         "position": "RB",
         "team": "KC",
         "red_zone_rushing_yards": 78
+      },
+      {
+        "player_id": "00-0039738",
+        "name": "B.Corum",
+        "position": "RB",
+        "team": "LA",
+        "red_zone_rushing_yards": 76
       },
       {
         "player_id": "00-0036223",
@@ -27970,13 +28026,6 @@
         "position": "RB",
         "team": "LAC",
         "red_zone_rushing_yards": 61
-      },
-      {
-        "player_id": "00-0039738",
-        "name": "B.Corum",
-        "position": "RB",
-        "team": "LA",
-        "red_zone_rushing_yards": 60
       },
       {
         "player_id": "00-0038542",
@@ -28245,6 +28294,13 @@
         "red_zone_rushing_yards": 19
       },
       {
+        "player_id": "00-0038685",
+        "name": "C.Brooks",
+        "position": "RB",
+        "team": "GB",
+        "red_zone_rushing_yards": 18
+      },
+      {
         "player_id": "00-0040236",
         "name": "K.Monangai",
         "position": "RB",
@@ -28306,13 +28362,6 @@
         "position": "RB",
         "team": "LAC",
         "red_zone_rushing_yards": 15
-      },
-      {
-        "player_id": "00-0038685",
-        "name": "C.Brooks",
-        "position": "RB",
-        "team": "GB",
-        "red_zone_rushing_yards": 14
       },
       {
         "player_id": "00-0040129",
@@ -28399,6 +28448,13 @@
         "red_zone_rushing_yards": 11
       },
       {
+        "player_id": "00-0040142",
+        "name": "K.Johnson",
+        "position": "RB",
+        "team": "GB",
+        "red_zone_rushing_yards": 11
+      },
+      {
         "player_id": "00-0039373",
         "name": "A.Estime",
         "position": "RB",
@@ -28453,13 +28509,6 @@
         "position": "RB",
         "team": "TEN",
         "red_zone_rushing_yards": 9
-      },
-      {
-        "player_id": "00-0040142",
-        "name": "K.Johnson",
-        "position": "RB",
-        "team": "GB",
-        "red_zone_rushing_yards": 8
       },
       {
         "player_id": "00-0040735",
@@ -28535,6 +28584,13 @@
         "player_id": "00-0037557",
         "name": "R.Rivers",
         "position": "RB",
+        "team": "LA",
+        "red_zone_rushing_yards": 6
+      },
+      {
+        "player_id": "00-0038359",
+        "name": "X.Smith",
+        "position": "WR",
         "team": "LA",
         "red_zone_rushing_yards": 6
       },
@@ -28863,6 +28919,13 @@
         "red_zone_rushing_tds": 8
       },
       {
+        "player_id": "00-0037840",
+        "name": "K.Williams",
+        "position": "RB",
+        "team": "LA",
+        "red_zone_rushing_tds": 7
+      },
+      {
         "player_id": "00-0041496",
         "name": "J.Coleman",
         "position": "RB",
@@ -28877,24 +28940,17 @@
         "red_zone_rushing_tds": 6
       },
       {
-        "player_id": "00-0037840",
-        "name": "K.Williams",
+        "player_id": "00-0039738",
+        "name": "B.Corum",
         "position": "RB",
         "team": "LA",
-        "red_zone_rushing_tds": 6
+        "red_zone_rushing_tds": 5
       },
       {
         "player_id": "00-0033293",
         "name": "A.Jones",
         "position": "RB",
         "team": "MIN",
-        "red_zone_rushing_tds": 4
-      },
-      {
-        "player_id": "00-0039738",
-        "name": "B.Corum",
-        "position": "RB",
-        "team": "LA",
         "red_zone_rushing_tds": 4
       },
       {
@@ -29728,6 +29784,13 @@
         "name": "X.Hutchinson",
         "position": "WR",
         "team": "HOU",
+        "red_zone_rushing_tds": 0
+      },
+      {
+        "player_id": "00-0038359",
+        "name": "X.Smith",
+        "position": "WR",
+        "team": "LA",
         "red_zone_rushing_tds": 0
       },
       {

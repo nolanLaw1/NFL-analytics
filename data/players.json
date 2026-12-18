@@ -1478,6 +1478,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -2559,23 +2569,23 @@
       "carries": 2,
       "rushing_yards": 4,
       "rushing_tds": 0,
-      "targets": 17,
-      "receptions": 12,
-      "receiving_yards": 100,
-      "receiving_tds": 3,
+      "targets": 19,
+      "receptions": 14,
+      "receiving_yards": 106,
+      "receiving_tds": 4,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 3.9080459770114944,
+      "target_share": 4.05982905982906,
       "red_zone_rushes": 2,
-      "red_zone_targets": 4,
-      "red_zone_receptions": 3,
-      "red_zone_receiving_yards": 12,
-      "red_zone_receiving_touchdowns": 3,
+      "red_zone_targets": 5,
+      "red_zone_receptions": 4,
+      "red_zone_receiving_yards": 18,
+      "red_zone_receiving_touchdowns": 4,
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 2,
-      "red_zone_target_share": 5.970149253731343,
-      "red_zone_rush_share": 2.7777777777777777,
+      "red_zone_target_share": 7.042253521126761,
+      "red_zone_rush_share": 2.5316455696202533,
       "weekly": [
         {
           "week": 2,
@@ -2666,6 +2676,16 @@
           "red_zone_targets": 1,
           "red_zone_target_share": 25.0,
           "red_zone_carries": 1
+        },
+        {
+          "week": 15,
+          "targets": 2,
+          "target_share": 6.1,
+          "carries": 0,
+          "receptions": 2,
+          "red_zone_targets": 1,
+          "red_zone_target_share": 20.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -3219,22 +3239,22 @@
       "carries": 0,
       "rushing_yards": 0,
       "rushing_tds": 0,
-      "targets": 82,
-      "receptions": 60,
-      "receiving_yards": 591,
+      "targets": 85,
+      "receptions": 62,
+      "receiving_yards": 604,
       "receiving_tds": 2,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 18.850574712643677,
+      "target_share": 18.162393162393162,
       "red_zone_rushes": 0,
-      "red_zone_targets": 6,
-      "red_zone_receptions": 3,
-      "red_zone_receiving_yards": 14,
+      "red_zone_targets": 7,
+      "red_zone_receptions": 4,
+      "red_zone_receiving_yards": 22,
       "red_zone_receiving_touchdowns": 2,
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 17.142857142857142,
+      "red_zone_target_share": 20,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -3365,6 +3385,16 @@
           "receptions": 3,
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 3,
+          "target_share": 9.1,
+          "carries": 0,
+          "receptions": 2,
+          "red_zone_targets": 1,
+          "red_zone_target_share": 20.0,
           "red_zone_carries": 0
         }
       ]
@@ -3523,6 +3553,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -4164,6 +4204,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -4703,7 +4753,7 @@
       "receiving_tds": 1,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 2.2988505747126435,
+      "target_share": 2.1367521367521367,
       "red_zone_rushes": 0,
       "red_zone_targets": 2,
       "red_zone_receptions": 1,
@@ -4712,7 +4762,7 @@
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 2.9850746268656714,
+      "red_zone_target_share": 2.8169014084507045,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -5619,13 +5669,13 @@
       "carries": 0,
       "rushing_yards": 0,
       "rushing_tds": 0,
-      "targets": 63,
-      "receptions": 40,
-      "receiving_yards": 640,
+      "targets": 70,
+      "receptions": 45,
+      "receiving_yards": 746,
       "receiving_tds": 4,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 14.482758620689657,
+      "target_share": 14.957264957264957,
       "red_zone_rushes": 0,
       "red_zone_targets": 12,
       "red_zone_receptions": 7,
@@ -5634,7 +5684,7 @@
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 17.91044776119403,
+      "red_zone_target_share": 16.901408450704224,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -5733,6 +5783,16 @@
           "target_share": 11.1,
           "carries": 0,
           "receptions": 1,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 7,
+          "target_share": 21.2,
+          "carries": 0,
+          "receptions": 5,
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
@@ -8864,6 +8924,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -10233,7 +10303,7 @@
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 0.22988505747126436,
+      "target_share": 0.2136752136752137,
       "red_zone_rushes": 0,
       "red_zone_targets": 0,
       "red_zone_receptions": 0,
@@ -10257,6 +10327,16 @@
         },
         {
           "week": 12,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -10951,13 +11031,13 @@
       "carries": 0,
       "rushing_yards": 0,
       "rushing_tds": 0,
-      "targets": 11,
+      "targets": 12,
       "receptions": 9,
       "receiving_yards": 122,
       "receiving_tds": 1,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 2.528735632183908,
+      "target_share": 2.564102564102564,
       "red_zone_rushes": 0,
       "red_zone_targets": 3,
       "red_zone_receptions": 1,
@@ -10966,7 +11046,7 @@
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 4.477611940298507,
+      "red_zone_target_share": 4.225352112676056,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -11005,6 +11085,16 @@
           "target_share": 3.7,
           "carries": 0,
           "receptions": 1,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 1,
+          "target_share": 3.0,
+          "carries": 0,
+          "receptions": 0,
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
@@ -14188,26 +14278,26 @@
       "passing_yards": 0,
       "passing_tds": 0,
       "interceptions": 0,
-      "carries": 171,
-      "rushing_yards": 787,
+      "carries": 186,
+      "rushing_yards": 826,
       "rushing_tds": 11,
-      "targets": 70,
-      "receptions": 55,
-      "receiving_yards": 550,
-      "receiving_tds": 5,
+      "targets": 77,
+      "receptions": 62,
+      "receiving_yards": 663,
+      "receiving_tds": 6,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 16.091954022988507,
-      "red_zone_rushes": 39,
+      "target_share": 16.45299145299145,
+      "red_zone_rushes": 40,
       "red_zone_targets": 14,
       "red_zone_receptions": 11,
       "red_zone_receiving_yards": 89,
       "red_zone_receiving_touchdowns": 3,
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
-      "red_zone_carries": 39,
-      "red_zone_target_share": 20.8955223880597,
-      "red_zone_rush_share": 54.166666666666664,
+      "red_zone_carries": 40,
+      "red_zone_target_share": 19.718309859154928,
+      "red_zone_rush_share": 50.63291139240506,
       "weekly": [
         {
           "week": 1,
@@ -14338,6 +14428,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 2
+        },
+        {
+          "week": 15,
+          "targets": 7,
+          "target_share": 21.2,
+          "carries": 15,
+          "receptions": 7,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 1
         }
       ]
     },
@@ -14509,22 +14609,22 @@
       "carries": 0,
       "rushing_yards": 0,
       "rushing_tds": 0,
-      "targets": 82,
-      "receptions": 55,
-      "receiving_yards": 724,
-      "receiving_tds": 10,
+      "targets": 88,
+      "receptions": 59,
+      "receiving_yards": 762,
+      "receiving_tds": 11,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 18.850574712643677,
+      "target_share": 18.803418803418804,
       "red_zone_rushes": 0,
-      "red_zone_targets": 19,
-      "red_zone_receptions": 14,
-      "red_zone_receiving_yards": 131,
-      "red_zone_receiving_touchdowns": 9,
+      "red_zone_targets": 20,
+      "red_zone_receptions": 15,
+      "red_zone_receiving_yards": 137,
+      "red_zone_receiving_touchdowns": 10,
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 28.35820895522388,
+      "red_zone_target_share": 28.169014084507044,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -14655,6 +14755,16 @@
           "receptions": 3,
           "red_zone_targets": 1,
           "red_zone_target_share": 25.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 6,
+          "target_share": 18.2,
+          "carries": 0,
+          "receptions": 4,
+          "red_zone_targets": 1,
+          "red_zone_target_share": 20.0,
           "red_zone_carries": 0
         }
       ]
@@ -16885,6 +16995,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -19495,22 +19615,22 @@
       "carries": 0,
       "rushing_yards": 0,
       "rushing_tds": 0,
-      "targets": 22,
-      "receptions": 15,
-      "receiving_yards": 150,
+      "targets": 28,
+      "receptions": 19,
+      "receiving_yards": 198,
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 6.232294617563739,
+      "target_share": 7.088607594936709,
       "red_zone_rushes": 0,
-      "red_zone_targets": 6,
+      "red_zone_targets": 8,
       "red_zone_receptions": 4,
       "red_zone_receiving_yards": 33,
       "red_zone_receiving_touchdowns": 0,
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 13.636363636363635,
+      "red_zone_target_share": 15.686274509803921,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -19571,6 +19691,16 @@
           "receptions": 2,
           "red_zone_targets": 1,
           "red_zone_target_share": 20.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 6,
+          "target_share": 14.3,
+          "carries": 0,
+          "receptions": 4,
+          "red_zone_targets": 2,
+          "red_zone_target_share": 28.6,
           "red_zone_carries": 0
         }
       ]
@@ -22570,6 +22700,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -22891,6 +23031,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -23247,7 +23397,7 @@
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 1.41643059490085,
+      "target_share": 1.2658227848101267,
       "red_zone_rushes": 0,
       "red_zone_targets": 0,
       "red_zone_receptions": 0,
@@ -24824,6 +24974,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -26161,6 +26321,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -30086,6 +30256,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -31145,6 +31325,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -32281,7 +32471,7 @@
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 0.45977011494252873,
+      "target_share": 0.4273504273504274,
       "red_zone_rushes": 0,
       "red_zone_targets": 0,
       "red_zone_receptions": 0,
@@ -34526,6 +34716,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -34935,7 +35135,7 @@
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 1.13314447592068,
+      "target_share": 1.0126582278481013,
       "red_zone_rushes": 0,
       "red_zone_targets": 1,
       "red_zone_receptions": 1,
@@ -34944,7 +35144,7 @@
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 2.272727272727273,
+      "red_zone_target_share": 1.9607843137254901,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -36047,6 +36247,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -45036,6 +45246,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -46144,6 +46364,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -46322,16 +46552,16 @@
       "passing_yards": 0,
       "passing_tds": 0,
       "interceptions": 0,
-      "carries": 20,
-      "rushing_yards": 207,
+      "carries": 21,
+      "rushing_yards": 211,
       "rushing_tds": 1,
-      "targets": 43,
-      "receptions": 34,
-      "receiving_yards": 424,
+      "targets": 48,
+      "receptions": 38,
+      "receiving_yards": 475,
       "receiving_tds": 4,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 9.885057471264368,
+      "target_share": 10.256410256410255,
       "red_zone_rushes": 3,
       "red_zone_targets": 8,
       "red_zone_receptions": 7,
@@ -46340,8 +46570,8 @@
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 3,
-      "red_zone_target_share": 11.940298507462686,
-      "red_zone_rush_share": 4.166666666666666,
+      "red_zone_target_share": 11.267605633802818,
+      "red_zone_rush_share": 3.79746835443038,
       "weekly": [
         {
           "week": 1,
@@ -46432,6 +46662,16 @@
           "red_zone_targets": 1,
           "red_zone_target_share": 25.0,
           "red_zone_carries": 1
+        },
+        {
+          "week": 15,
+          "targets": 5,
+          "target_share": 15.2,
+          "carries": 1,
+          "receptions": 4,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -46897,6 +47137,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -49965,6 +50215,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -55884,6 +56144,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -56594,6 +56864,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -57291,31 +57571,31 @@
       "name": "Justin Herbert",
       "position": "QB",
       "team": "LAC",
-      "attempts": 328,
-      "completions": 206,
-      "passing_yards": 2312,
-      "passing_tds": 11,
+      "attempts": 373,
+      "completions": 235,
+      "passing_yards": 2603,
+      "passing_tds": 13,
       "interceptions": 0,
-      "carries": 61,
-      "rushing_yards": 344,
+      "carries": 64,
+      "rushing_yards": 352,
       "rushing_tds": 3,
       "targets": 1,
       "receptions": 0,
       "receiving_yards": 0,
       "receiving_tds": 0,
-      "completion_pct": 62.80487804878049,
-      "yards_per_attempt": 7.048780487804878,
-      "target_share": 0.28328611898017,
-      "red_zone_rushes": 10,
+      "completion_pct": 63.00268096514745,
+      "yards_per_attempt": 6.978552278820375,
+      "target_share": 0.25316455696202533,
+      "red_zone_rushes": 11,
       "red_zone_targets": 1,
       "red_zone_receptions": 0,
       "red_zone_receiving_yards": 0,
       "red_zone_receiving_touchdowns": 0,
-      "red_zone_pass_attempts": 44,
-      "red_zone_pass_touchdowns": 9,
-      "red_zone_carries": 10,
-      "red_zone_target_share": 2.272727272727273,
-      "red_zone_rush_share": 18.181818181818183,
+      "red_zone_pass_attempts": 51,
+      "red_zone_pass_touchdowns": 11,
+      "red_zone_carries": 11,
+      "red_zone_target_share": 1.9607843137254901,
+      "red_zone_rush_share": 18.64406779661017,
       "weekly": [
         {
           "week": 1,
@@ -57432,6 +57712,16 @@
           "targets": 0,
           "target_share": 0.0,
           "carries": 9,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 1
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 3,
           "receptions": 0,
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
@@ -68492,6 +68782,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -69194,6 +69494,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -69871,7 +70181,7 @@
       "receiving_tds": 1,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 2.528735632183908,
+      "target_share": 2.3504273504273505,
       "red_zone_rushes": 0,
       "red_zone_targets": 3,
       "red_zone_receptions": 1,
@@ -69880,7 +70190,7 @@
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 4.477611940298507,
+      "red_zone_target_share": 4.225352112676056,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -73116,6 +73426,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -74364,8 +74684,8 @@
       "passing_yards": 230,
       "passing_tds": 2,
       "interceptions": 0,
-      "carries": 14,
-      "rushing_yards": 12,
+      "carries": 16,
+      "rushing_yards": 10,
       "rushing_tds": 0,
       "targets": 0,
       "receptions": 0,
@@ -74383,7 +74703,7 @@
       "red_zone_pass_touchdowns": 2,
       "red_zone_carries": 2,
       "red_zone_target_share": 0,
-      "red_zone_rush_share": 2.7777777777777777,
+      "red_zone_rush_share": 2.5316455696202533,
       "weekly": [
         {
           "week": 2,
@@ -74424,6 +74744,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 2
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 2,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -75877,6 +76207,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -81902,6 +82242,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -86571,6 +86921,16 @@
         },
         {
           "week": 11,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -96153,31 +96513,31 @@
       "name": "Brock Purdy",
       "position": "QB",
       "team": "SF",
-      "attempts": 352,
-      "completions": 251,
-      "passing_yards": 3149,
-      "passing_tds": 29,
+      "attempts": 385,
+      "completions": 275,
+      "passing_yards": 3476,
+      "passing_tds": 32,
       "interceptions": 0,
-      "carries": 54,
-      "rushing_yards": 260,
+      "carries": 56,
+      "rushing_yards": 275,
       "rushing_tds": 2,
       "targets": 0,
       "receptions": 0,
       "receiving_yards": 0,
       "receiving_tds": 0,
-      "completion_pct": 71.30681818181817,
-      "yards_per_attempt": 8.946022727272727,
+      "completion_pct": 71.42857142857143,
+      "yards_per_attempt": 9.028571428571428,
       "target_share": 0,
-      "red_zone_rushes": 11,
+      "red_zone_rushes": 12,
       "red_zone_targets": 0,
       "red_zone_receptions": 0,
       "red_zone_receiving_yards": 0,
       "red_zone_receiving_touchdowns": 0,
-      "red_zone_pass_attempts": 62,
-      "red_zone_pass_touchdowns": 22,
-      "red_zone_carries": 11,
+      "red_zone_pass_attempts": 67,
+      "red_zone_pass_touchdowns": 24,
+      "red_zone_carries": 12,
       "red_zone_target_share": 0,
-      "red_zone_rush_share": 15.277777777777779,
+      "red_zone_rush_share": 15.18987341772152,
       "weekly": [
         {
           "week": 1,
@@ -96298,6 +96658,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 2
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 2,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 1
         }
       ]
     },
@@ -97881,22 +98251,22 @@
       "carries": 1,
       "rushing_yards": 3,
       "rushing_tds": 0,
-      "targets": 28,
-      "receptions": 18,
-      "receiving_yards": 167,
-      "receiving_tds": 0,
+      "targets": 34,
+      "receptions": 23,
+      "receiving_yards": 219,
+      "receiving_tds": 1,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 7.932011331444759,
+      "target_share": 8.60759493670886,
       "red_zone_rushes": 0,
-      "red_zone_targets": 2,
-      "red_zone_receptions": 1,
-      "red_zone_receiving_yards": 5,
-      "red_zone_receiving_touchdowns": 0,
+      "red_zone_targets": 3,
+      "red_zone_receptions": 2,
+      "red_zone_receiving_yards": 6,
+      "red_zone_receiving_touchdowns": 1,
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 4.545454545454546,
+      "red_zone_target_share": 5.88235294117647,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -98007,6 +98377,16 @@
           "receptions": 1,
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 6,
+          "target_share": 14.3,
+          "carries": 0,
+          "receptions": 5,
+          "red_zone_targets": 1,
+          "red_zone_target_share": 14.3,
           "red_zone_carries": 0
         }
       ]
@@ -103476,16 +103856,16 @@
       "passing_yards": 0,
       "passing_tds": 0,
       "interceptions": 0,
-      "carries": 53,
-      "rushing_yards": 185,
+      "carries": 54,
+      "rushing_yards": 191,
       "rushing_tds": 0,
-      "targets": 28,
-      "receptions": 20,
-      "receiving_yards": 114,
+      "targets": 30,
+      "receptions": 21,
+      "receiving_yards": 117,
       "receiving_tds": 1,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 7.932011331444759,
+      "target_share": 7.59493670886076,
       "red_zone_rushes": 5,
       "red_zone_targets": 4,
       "red_zone_receptions": 1,
@@ -103494,8 +103874,8 @@
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 5,
-      "red_zone_target_share": 9.090909090909092,
-      "red_zone_rush_share": 9.090909090909092,
+      "red_zone_target_share": 7.8431372549019605,
+      "red_zone_rush_share": 8.47457627118644,
       "weekly": [
         {
           "week": 1,
@@ -103615,6 +103995,16 @@
           "receptions": 0,
           "red_zone_targets": 1,
           "red_zone_target_share": 20.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 2,
+          "target_share": 4.8,
+          "carries": 1,
+          "receptions": 1,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
           "red_zone_carries": 0
         }
       ]
@@ -105485,22 +105875,22 @@
       "carries": 4,
       "rushing_yards": 9,
       "rushing_tds": 0,
-      "targets": 48,
-      "receptions": 23,
-      "receiving_yards": 452,
+      "targets": 57,
+      "receptions": 29,
+      "receiving_yards": 514,
       "receiving_tds": 2,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 13.59773371104816,
+      "target_share": 14.430379746835442,
       "red_zone_rushes": 0,
-      "red_zone_targets": 1,
+      "red_zone_targets": 2,
       "red_zone_receptions": 0,
       "red_zone_receiving_yards": 0,
       "red_zone_receiving_touchdowns": 0,
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 2.272727272727273,
+      "red_zone_target_share": 3.9215686274509802,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -105621,6 +106011,16 @@
           "receptions": 5,
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 9,
+          "target_share": 21.4,
+          "carries": 0,
+          "receptions": 6,
+          "red_zone_targets": 1,
+          "red_zone_target_share": 14.3,
           "red_zone_carries": 0
         }
       ]
@@ -106711,6 +107111,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -108441,22 +108851,22 @@
       "carries": 2,
       "rushing_yards": 1,
       "rushing_tds": 0,
-      "targets": 6,
-      "receptions": 3,
-      "receiving_yards": 35,
-      "receiving_tds": 1,
+      "targets": 11,
+      "receptions": 7,
+      "receiving_yards": 79,
+      "receiving_tds": 2,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 1.69971671388102,
+      "target_share": 2.7848101265822782,
       "red_zone_rushes": 0,
-      "red_zone_targets": 1,
-      "red_zone_receptions": 1,
-      "red_zone_receiving_yards": 15,
-      "red_zone_receiving_touchdowns": 1,
+      "red_zone_targets": 2,
+      "red_zone_receptions": 2,
+      "red_zone_receiving_yards": 29,
+      "red_zone_receiving_touchdowns": 2,
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 2.272727272727273,
+      "red_zone_target_share": 3.9215686274509802,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -108577,6 +108987,16 @@
           "receptions": 1,
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 5,
+          "target_share": 11.9,
+          "carries": 0,
+          "receptions": 4,
+          "red_zone_targets": 1,
+          "red_zone_target_share": 14.3,
           "red_zone_carries": 0
         }
       ]
@@ -115955,6 +116375,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -123386,6 +123816,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -124773,6 +125213,16 @@
         },
         {
           "week": 13,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -129270,6 +129720,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -129801,6 +130261,16 @@
       "weekly": [
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -130743,7 +131213,7 @@
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 2.528735632183908,
+      "target_share": 2.3504273504273505,
       "red_zone_rushes": 0,
       "red_zone_targets": 0,
       "red_zone_receptions": 0,
@@ -131018,6 +131488,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -131259,6 +131739,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -132535,7 +133025,7 @@
       "receiving_tds": 1,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 7.0821529745042495,
+      "target_share": 6.329113924050633,
       "red_zone_rushes": 3,
       "red_zone_targets": 2,
       "red_zone_receptions": 2,
@@ -132544,8 +133034,8 @@
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 3,
-      "red_zone_target_share": 4.545454545454546,
-      "red_zone_rush_share": 5.454545454545454,
+      "red_zone_target_share": 3.9215686274509802,
+      "red_zone_rush_share": 5.084745762711865,
       "weekly": [
         {
           "week": 2,
@@ -135647,7 +136137,7 @@
       "receiving_tds": 1,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 0.28328611898017,
+      "target_share": 0.25316455696202533,
       "red_zone_rushes": 0,
       "red_zone_targets": 1,
       "red_zone_receptions": 1,
@@ -135656,7 +136146,7 @@
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 2.272727272727273,
+      "red_zone_target_share": 1.9607843137254901,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -151005,22 +151495,22 @@
       "carries": 0,
       "rushing_yards": 0,
       "rushing_tds": 0,
-      "targets": 54,
-      "receptions": 36,
-      "receiving_yards": 533,
+      "targets": 58,
+      "receptions": 39,
+      "receiving_yards": 566,
       "receiving_tds": 4,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 15.29745042492918,
+      "target_share": 14.683544303797468,
       "red_zone_rushes": 0,
-      "red_zone_targets": 7,
-      "red_zone_receptions": 4,
-      "red_zone_receiving_yards": 44,
+      "red_zone_targets": 9,
+      "red_zone_receptions": 5,
+      "red_zone_receiving_yards": 45,
       "red_zone_receiving_touchdowns": 4,
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 15.909090909090908,
+      "red_zone_target_share": 17.647058823529413,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -151121,6 +151611,16 @@
           "receptions": 6,
           "red_zone_targets": 2,
           "red_zone_target_share": 40.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 4,
+          "target_share": 9.5,
+          "carries": 0,
+          "receptions": 3,
+          "red_zone_targets": 2,
+          "red_zone_target_share": 28.6,
           "red_zone_carries": 0
         }
       ]
@@ -158590,6 +159090,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -159241,6 +159751,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -161380,26 +161900,26 @@
       "passing_yards": 0,
       "passing_tds": 0,
       "interceptions": 0,
-      "carries": 1,
-      "rushing_yards": 9,
+      "carries": 2,
+      "rushing_yards": 23,
       "rushing_tds": 0,
-      "targets": 20,
+      "targets": 21,
       "receptions": 16,
       "receiving_yards": 322,
       "receiving_tds": 1,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 4.597701149425287,
+      "target_share": 4.487179487179487,
       "red_zone_rushes": 1,
-      "red_zone_targets": 1,
+      "red_zone_targets": 2,
       "red_zone_receptions": 1,
       "red_zone_receiving_yards": 4,
       "red_zone_receiving_touchdowns": 0,
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 1,
-      "red_zone_target_share": 1.4925373134328357,
-      "red_zone_rush_share": 1.3888888888888888,
+      "red_zone_target_share": 2.8169014084507045,
+      "red_zone_rush_share": 1.2658227848101267,
       "weekly": [
         {
           "week": 3,
@@ -161479,6 +161999,16 @@
           "receptions": 0,
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 1,
+          "target_share": 3.0,
+          "carries": 1,
+          "receptions": 0,
+          "red_zone_targets": 1,
+          "red_zone_target_share": 20.0,
           "red_zone_carries": 0
         }
       ]
@@ -161796,8 +162326,8 @@
       "passing_yards": 0,
       "passing_tds": 0,
       "interceptions": 0,
-      "carries": 10,
-      "rushing_yards": 39,
+      "carries": 15,
+      "rushing_yards": 59,
       "rushing_tds": 0,
       "targets": 1,
       "receptions": 1,
@@ -161805,7 +162335,7 @@
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 0.22988505747126436,
+      "target_share": 0.2136752136752137,
       "red_zone_rushes": 0,
       "red_zone_targets": 0,
       "red_zone_receptions": 0,
@@ -161912,6 +162442,16 @@
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 5,
           "receptions": 0,
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
@@ -162493,13 +163033,13 @@
       "carries": 0,
       "rushing_yards": 0,
       "rushing_tds": 0,
-      "targets": 17,
-      "receptions": 7,
-      "receiving_yards": 106,
+      "targets": 19,
+      "receptions": 8,
+      "receiving_yards": 126,
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 4.815864022662889,
+      "target_share": 4.810126582278481,
       "red_zone_rushes": 0,
       "red_zone_targets": 2,
       "red_zone_receptions": 0,
@@ -162508,7 +163048,7 @@
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 4.545454545454546,
+      "red_zone_target_share": 3.9215686274509802,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -162567,6 +163107,16 @@
           "target_share": 4.0,
           "carries": 0,
           "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 2,
+          "target_share": 4.8,
+          "carries": 0,
+          "receptions": 1,
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
@@ -162697,6 +163247,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -163039,13 +163599,13 @@
       "carries": 1,
       "rushing_yards": 2,
       "rushing_tds": 0,
-      "targets": 34,
-      "receptions": 22,
-      "receiving_yards": 202,
+      "targets": 37,
+      "receptions": 23,
+      "receiving_yards": 209,
       "receiving_tds": 2,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 9.631728045325778,
+      "target_share": 9.367088607594937,
       "red_zone_rushes": 0,
       "red_zone_targets": 9,
       "red_zone_receptions": 4,
@@ -163054,7 +163614,7 @@
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 20.454545454545457,
+      "red_zone_target_share": 17.647058823529413,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -163175,6 +163735,16 @@
           "receptions": 2,
           "red_zone_targets": 1,
           "red_zone_target_share": 20.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 3,
+          "target_share": 7.1,
+          "carries": 0,
+          "receptions": 1,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
           "red_zone_carries": 0
         }
       ]
@@ -168211,7 +168781,7 @@
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 1.41643059490085,
+      "target_share": 1.2658227848101267,
       "red_zone_rushes": 0,
       "red_zone_targets": 2,
       "red_zone_receptions": 0,
@@ -168220,7 +168790,7 @@
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 4.545454545454546,
+      "red_zone_target_share": 3.9215686274509802,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -170488,6 +171058,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -170521,7 +171101,7 @@
       "red_zone_pass_touchdowns": 1,
       "red_zone_carries": 1,
       "red_zone_target_share": 0,
-      "red_zone_rush_share": 1.8181818181818181,
+      "red_zone_rush_share": 1.694915254237288,
       "weekly": [
         {
           "week": 9,
@@ -171977,6 +172557,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -175874,6 +176464,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -176210,26 +176810,26 @@
       "passing_yards": 0,
       "passing_tds": 0,
       "interceptions": 0,
-      "carries": 192,
-      "rushing_yards": 764,
+      "carries": 204,
+      "rushing_yards": 808,
       "rushing_tds": 6,
-      "targets": 19,
-      "receptions": 16,
-      "receiving_yards": 93,
+      "targets": 24,
+      "receptions": 20,
+      "receiving_yards": 115,
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 5.382436260623229,
-      "red_zone_rushes": 36,
+      "target_share": 6.075949367088607,
+      "red_zone_rushes": 39,
       "red_zone_targets": 0,
       "red_zone_receptions": 0,
       "red_zone_receiving_yards": 0,
       "red_zone_receiving_touchdowns": 0,
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
-      "red_zone_carries": 36,
+      "red_zone_carries": 39,
       "red_zone_target_share": 0,
-      "red_zone_rush_share": 65.45454545454545,
+      "red_zone_rush_share": 66.10169491525424,
       "weekly": [
         {
           "week": 1,
@@ -176357,6 +176957,16 @@
           "target_share": 4.0,
           "carries": 16,
           "receptions": 1,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 3
+        },
+        {
+          "week": 15,
+          "targets": 5,
+          "target_share": 11.9,
+          "carries": 12,
+          "receptions": 4,
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 3
@@ -180485,7 +181095,7 @@
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 15.01416430594901,
+      "target_share": 13.41772151898734,
       "red_zone_rushes": 0,
       "red_zone_targets": 5,
       "red_zone_receptions": 5,
@@ -180494,7 +181104,7 @@
       "red_zone_pass_attempts": 1,
       "red_zone_pass_touchdowns": 0,
       "red_zone_carries": 0,
-      "red_zone_target_share": 11.363636363636363,
+      "red_zone_target_share": 9.803921568627452,
       "red_zone_rush_share": 0,
       "weekly": [
         {
@@ -190610,26 +191220,26 @@
       "passing_yards": 0,
       "passing_tds": 0,
       "interceptions": 0,
-      "carries": 100,
-      "rushing_yards": 449,
-      "rushing_tds": 3,
-      "targets": 11,
+      "carries": 109,
+      "rushing_yards": 480,
+      "rushing_tds": 4,
+      "targets": 12,
       "receptions": 8,
       "receiving_yards": 36,
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 2.528735632183908,
-      "red_zone_rushes": 14,
+      "target_share": 2.564102564102564,
+      "red_zone_rushes": 19,
       "red_zone_targets": 0,
       "red_zone_receptions": 0,
       "red_zone_receiving_yards": 0,
       "red_zone_receiving_touchdowns": 0,
       "red_zone_pass_attempts": 0,
       "red_zone_pass_touchdowns": 0,
-      "red_zone_carries": 14,
+      "red_zone_carries": 19,
       "red_zone_target_share": 0,
-      "red_zone_rush_share": 19.444444444444446,
+      "red_zone_rush_share": 24.050632911392405,
       "weekly": [
         {
           "week": 1,
@@ -190760,6 +191370,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 1
+        },
+        {
+          "week": 15,
+          "targets": 1,
+          "target_share": 3.0,
+          "carries": 9,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 5
         }
       ]
     },
@@ -191673,6 +192293,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -192877,6 +193507,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -194445,6 +195085,16 @@
       "weekly": [
         {
           "week": 12,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -198434,6 +199084,50 @@
       ]
     },
     {
+      "player_id": "00-0041362",
+      "player_name": "Jalen Stroman",
+      "name": "Jalen Stroman",
+      "position": "SAF",
+      "team": "SF",
+      "attempts": 0,
+      "completions": 0,
+      "passing_yards": 0,
+      "passing_tds": 0,
+      "interceptions": 0,
+      "carries": 0,
+      "rushing_yards": 0,
+      "rushing_tds": 0,
+      "targets": 0,
+      "receptions": 0,
+      "receiving_yards": 0,
+      "receiving_tds": 0,
+      "completion_pct": 0,
+      "yards_per_attempt": 0,
+      "target_share": 0,
+      "red_zone_rushes": 0,
+      "red_zone_targets": 0,
+      "red_zone_receptions": 0,
+      "red_zone_receiving_yards": 0,
+      "red_zone_receiving_touchdowns": 0,
+      "red_zone_pass_attempts": 0,
+      "red_zone_pass_touchdowns": 0,
+      "red_zone_carries": 0,
+      "red_zone_target_share": 0,
+      "red_zone_rush_share": 0,
+      "weekly": [
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        }
+      ]
+    },
+    {
       "player_id": "00-0041363",
       "player_name": "James Thompson Jr.",
       "name": "James Thompson Jr.",
@@ -198537,6 +199231,16 @@
         },
         {
           "week": 13,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -198715,6 +199419,50 @@
         },
         {
           "week": 13,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        }
+      ]
+    },
+    {
+      "player_id": "00-0041372",
+      "player_name": "Lander Barton",
+      "name": "Lander Barton",
+      "position": "LB",
+      "team": "LAC",
+      "attempts": 0,
+      "completions": 0,
+      "passing_yards": 0,
+      "passing_tds": 0,
+      "interceptions": 0,
+      "carries": 0,
+      "rushing_yards": 0,
+      "rushing_tds": 0,
+      "targets": 0,
+      "receptions": 0,
+      "receiving_yards": 0,
+      "receiving_tds": 0,
+      "completion_pct": 0,
+      "yards_per_attempt": 0,
+      "target_share": 0,
+      "red_zone_rushes": 0,
+      "red_zone_targets": 0,
+      "red_zone_receptions": 0,
+      "red_zone_receiving_yards": 0,
+      "red_zone_receiving_touchdowns": 0,
+      "red_zone_pass_attempts": 0,
+      "red_zone_pass_touchdowns": 0,
+      "red_zone_carries": 0,
+      "red_zone_target_share": 0,
+      "red_zone_rush_share": 0,
+      "weekly": [
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -198967,6 +199715,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,
@@ -207478,6 +208236,16 @@
           "red_zone_targets": 0,
           "red_zone_target_share": 0.0,
           "red_zone_carries": 0
+        },
+        {
+          "week": 15,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
         }
       ]
     },
@@ -208007,7 +208775,7 @@
       "receiving_tds": 0,
       "completion_pct": 0,
       "yards_per_attempt": 0,
-      "target_share": 0.84985835694051,
+      "target_share": 0.7594936708860759,
       "red_zone_rushes": 0,
       "red_zone_targets": 0,
       "red_zone_receptions": 0,
@@ -208303,6 +209071,16 @@
         },
         {
           "week": 14,
+          "targets": 0,
+          "target_share": 0.0,
+          "carries": 0,
+          "receptions": 0,
+          "red_zone_targets": 0,
+          "red_zone_target_share": 0.0,
+          "red_zone_carries": 0
+        },
+        {
+          "week": 15,
           "targets": 0,
           "target_share": 0.0,
           "carries": 0,

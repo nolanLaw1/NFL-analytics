@@ -1263,28 +1263,28 @@
     },
     {
       "team": "DET",
-      "pass_rate": 0.5491525423728814,
-      "rz_pass_rate": 0.5,
+      "pass_rate": 0.5484210526315789,
+      "rz_pass_rate": 0.49122807017543857,
       "trailing_pass_rate": 0.6540284360189573,
-      "leading_pass_rate": 0.4946236559139785,
-      "two_minute_pass_rate": 0.5977011494252874,
+      "leading_pass_rate": 0.49607843137254903,
+      "two_minute_pass_rate": 0.5869565217391305,
       "down_splits": [
         {
-          "pass": 195,
-          "runs": 207,
-          "pass_rate": 0.48507462686567165,
+          "pass": 208,
+          "runs": 222,
+          "pass_rate": 0.48372093023255813,
           "down": 1
         },
         {
-          "pass": 149,
-          "runs": 146,
-          "pass_rate": 0.5050847457627119,
+          "pass": 160,
+          "runs": 158,
+          "pass_rate": 0.5031446540880503,
           "down": 2
         },
         {
-          "pass": 127,
-          "runs": 40,
-          "pass_rate": 0.7604790419161677,
+          "pass": 138,
+          "runs": 43,
+          "pass_rate": 0.7624309392265194,
           "down": 3
         },
         {
@@ -1378,6 +1378,12 @@
           "runs": 28,
           "pass_rate": 0.4909090909090909,
           "week": 15
+        },
+        {
+          "pass": 35,
+          "runs": 30,
+          "pass_rate": 0.5384615384615384,
+          "week": 16
         }
       ]
     },
@@ -2895,34 +2901,34 @@
     },
     {
       "team": "NYG",
-      "pass_rate": 0.5646651270207852,
-      "rz_pass_rate": 0.46846846846846846,
-      "trailing_pass_rate": 0.6119733924611973,
+      "pass_rate": 0.5684782608695652,
+      "rz_pass_rate": 0.4642857142857143,
+      "trailing_pass_rate": 0.6171079429735234,
       "leading_pass_rate": 0.4642857142857143,
-      "two_minute_pass_rate": 0.6941176470588235,
+      "two_minute_pass_rate": 0.72,
       "down_splits": [
         {
-          "pass": 180,
-          "runs": 193,
-          "pass_rate": 0.48257372654155495,
+          "pass": 191,
+          "runs": 205,
+          "pass_rate": 0.4823232323232323,
           "down": 1
         },
         {
-          "pass": 163,
-          "runs": 126,
-          "pass_rate": 0.5640138408304498,
+          "pass": 173,
+          "runs": 132,
+          "pass_rate": 0.5672131147540984,
           "down": 2
         },
         {
-          "pass": 138,
-          "runs": 47,
-          "pass_rate": 0.745945945945946,
+          "pass": 148,
+          "runs": 49,
+          "pass_rate": 0.751269035532995,
           "down": 3
         },
         {
-          "pass": 8,
+          "pass": 11,
           "runs": 11,
-          "pass_rate": 0.42105263157894735,
+          "pass_rate": 0.5,
           "down": 4
         }
       ],
@@ -3010,6 +3016,12 @@
           "runs": 34,
           "pass_rate": 0.3584905660377358,
           "week": 15
+        },
+        {
+          "pass": 34,
+          "runs": 20,
+          "pass_rate": 0.6296296296296297,
+          "week": 16
         }
       ]
     },

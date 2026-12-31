@@ -105,7 +105,7 @@
         "name": "D.London",
         "position": "WR",
         "team": "ATL",
-        "targets": 114
+        "targets": 115
       },
       {
         "player_id": "00-0037740",
@@ -136,18 +136,18 @@
         "targets": 100
       },
       {
+        "player_id": "00-0039338",
+        "name": "B.Bowers",
+        "position": "TE",
+        "team": "LV",
+        "targets": 99
+      },
+      {
         "player_id": "00-0040735",
         "name": "L.Burden",
         "position": "WR",
         "team": "CHI",
         "targets": 99
-      },
-      {
-        "player_id": "00-0039338",
-        "name": "B.Bowers",
-        "position": "TE",
-        "team": "LV",
-        "targets": 98
       },
       {
         "player_id": "00-0034960",
@@ -346,6 +346,13 @@
         "targets": 80
       },
       {
+        "player_id": "00-0041037",
+        "name": "D.Boston",
+        "position": "WR",
+        "team": "CLE",
+        "targets": 79
+      },
+      {
         "player_id": "00-0034827",
         "name": "D.Moore",
         "position": "WR",
@@ -357,13 +364,6 @@
         "name": "C.Douglas",
         "position": "WR",
         "team": "MIA",
-        "targets": 78
-      },
-      {
-        "player_id": "00-0041037",
-        "name": "D.Boston",
-        "position": "WR",
-        "team": "CLE",
         "targets": 78
       },
       {
@@ -437,17 +437,17 @@
         "targets": 70
       },
       {
-        "player_id": "00-0034348",
-        "name": "C.Sutton",
-        "position": "WR",
-        "team": "DEN",
-        "targets": 69
-      },
-      {
         "player_id": "00-0041042",
         "name": "M.Fields",
         "position": "WR",
         "team": "NYG",
+        "targets": 70
+      },
+      {
+        "player_id": "00-0034348",
+        "name": "C.Sutton",
+        "position": "WR",
+        "team": "DEN",
         "targets": 69
       },
       {
@@ -675,6 +675,13 @@
         "targets": 57
       },
       {
+        "player_id": "00-0037741",
+        "name": "J.Dotson",
+        "position": "WR",
+        "team": "ATL",
+        "targets": 57
+      },
+      {
         "player_id": "00-0038935",
         "name": "B.Strange",
         "position": "TE",
@@ -682,10 +689,10 @@
         "targets": 56
       },
       {
-        "player_id": "00-0037741",
-        "name": "J.Dotson",
+        "player_id": "00-0041525",
+        "name": "C.Bell",
         "position": "WR",
-        "team": "ATL",
+        "team": "MIA",
         "targets": 56
       },
       {
@@ -715,13 +722,6 @@
         "position": "WR",
         "team": "HOU",
         "targets": 55
-      },
-      {
-        "player_id": "00-0041525",
-        "name": "C.Bell",
-        "position": "WR",
-        "team": "MIA",
-        "targets": 54
       },
       {
         "player_id": "00-0038117",
@@ -815,6 +815,13 @@
         "targets": 49
       },
       {
+        "player_id": "00-0034351",
+        "name": "D.Goedert",
+        "position": "TE",
+        "team": "PHI",
+        "targets": 48
+      },
+      {
         "player_id": "00-0035719",
         "name": "D.Samuel",
         "position": "WR",
@@ -836,18 +843,11 @@
         "targets": 47
       },
       {
-        "player_id": "00-0034351",
-        "name": "D.Goedert",
-        "position": "TE",
-        "team": "PHI",
-        "targets": 47
-      },
-      {
         "player_id": "00-0036275",
         "name": "D.Swift",
         "position": "RB",
         "team": "CHI",
-        "targets": 46
+        "targets": 47
       },
       {
         "player_id": "00-0034829",
@@ -862,6 +862,13 @@
         "position": "TE",
         "team": "NYJ",
         "targets": 46
+      },
+      {
+        "player_id": "00-0039893",
+        "name": "Bri.Thomas",
+        "position": "WR",
+        "team": "JAX",
+        "targets": 45
       },
       {
         "player_id": "00-0041100",
@@ -892,20 +899,6 @@
         "targets": 44
       },
       {
-        "player_id": "00-0039893",
-        "name": "Bri.Thomas",
-        "position": "WR",
-        "team": "JAX",
-        "targets": 44
-      },
-      {
-        "player_id": "00-0040162",
-        "name": "D.Sampson",
-        "position": "RB",
-        "team": "CLE",
-        "targets": 44
-      },
-      {
         "player_id": "00-0038558",
         "name": "D.Washington",
         "position": "TE",
@@ -927,10 +920,10 @@
         "targets": 44
       },
       {
-        "player_id": "00-0036309",
-        "name": "D.Mooney",
-        "position": "WR",
-        "team": "NYG",
+        "player_id": "00-0040162",
+        "name": "D.Sampson",
+        "position": "RB",
+        "team": "CLE",
         "targets": 43
       },
       {
@@ -952,6 +945,13 @@
         "name": "A.Jones",
         "position": "RB",
         "team": "MIN",
+        "targets": 42
+      },
+      {
+        "player_id": "00-0036309",
+        "name": "D.Mooney",
+        "position": "WR",
+        "team": "NYG",
         "targets": 42
       },
       {
@@ -1179,6 +1179,13 @@
         "targets": 33
       },
       {
+        "player_id": "00-0040705",
+        "name": "C.Dike",
+        "position": "WR",
+        "team": "TEN",
+        "targets": 32
+      },
+      {
         "player_id": "00-0034837",
         "name": "C.Ridley",
         "position": "WR",
@@ -1226,13 +1233,6 @@
         "position": "WR",
         "team": "ATL",
         "targets": 32
-      },
-      {
-        "player_id": "00-0040705",
-        "name": "C.Dike",
-        "position": "WR",
-        "team": "TEN",
-        "targets": 31
       },
       {
         "player_id": "00-0037248",
@@ -1319,17 +1319,17 @@
         "targets": 29
       },
       {
-        "player_id": "00-0040715",
-        "name": "C.Skattebo",
-        "position": "RB",
-        "team": "NYG",
-        "targets": 29
-      },
-      {
         "player_id": "00-0039816",
         "name": "A.Gould",
         "position": "WR",
         "team": "IND",
+        "targets": 28
+      },
+      {
+        "player_id": "00-0040715",
+        "name": "C.Skattebo",
+        "position": "RB",
+        "team": "NYG",
         "targets": 28
       },
       {
@@ -2803,6 +2803,13 @@
         "targets": 3
       },
       {
+        "player_id": "00-0031484",
+        "name": "C.Manhertz",
+        "position": "TE",
+        "team": "NYG",
+        "targets": 3
+      },
+      {
         "player_id": "00-0038930",
         "name": "C.Washington",
         "position": "RB",
@@ -2884,13 +2891,6 @@
         "name": "C.Kiner",
         "position": "RB",
         "team": "NE",
-        "targets": 2
-      },
-      {
-        "player_id": "00-0031484",
-        "name": "C.Manhertz",
-        "position": "TE",
-        "team": "NYG",
         "targets": 2
       },
       {
@@ -18930,8 +18930,17 @@
         "position": "RB",
         "team": "LV",
         "red_zone_targets": 15,
-        "team_rz_targets": 71,
-        "rz_target_share": 0.2113
+        "team_rz_targets": 72,
+        "rz_target_share": 0.2083
+      },
+      {
+        "player_id": "00-0039338",
+        "name": "B.Bowers",
+        "position": "TE",
+        "team": "LV",
+        "red_zone_targets": 15,
+        "team_rz_targets": 72,
+        "rz_target_share": 0.2083
       },
       {
         "player_id": "00-0041037",
@@ -18986,15 +18995,6 @@
         "red_zone_targets": 15,
         "team_rz_targets": 79,
         "rz_target_share": 0.1899
-      },
-      {
-        "player_id": "00-0039338",
-        "name": "B.Bowers",
-        "position": "TE",
-        "team": "LV",
-        "red_zone_targets": 14,
-        "team_rz_targets": 71,
-        "rz_target_share": 0.1972
       },
       {
         "player_id": "00-0034827",
@@ -19056,8 +19056,8 @@
         "position": "WR",
         "team": "TEN",
         "red_zone_targets": 13,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.2281
+        "team_rz_targets": 58,
+        "rz_target_share": 0.2241
       },
       {
         "player_id": "00-0037240",
@@ -19083,8 +19083,8 @@
         "position": "WR",
         "team": "CHI",
         "red_zone_targets": 13,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.2281
+        "team_rz_targets": 58,
+        "rz_target_share": 0.2241
       },
       {
         "player_id": "00-0041048",
@@ -19119,8 +19119,8 @@
         "position": "TE",
         "team": "CHI",
         "red_zone_targets": 12,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.2105
+        "team_rz_targets": 58,
+        "rz_target_share": 0.2069
       },
       {
         "player_id": "00-0036244",
@@ -19200,8 +19200,8 @@
         "position": "WR",
         "team": "CHI",
         "red_zone_targets": 12,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.2105
+        "team_rz_targets": 58,
+        "rz_target_share": 0.2069
       },
       {
         "player_id": "00-0039067",
@@ -19254,8 +19254,8 @@
         "position": "TE",
         "team": "MIA",
         "red_zone_targets": 11,
-        "team_rz_targets": 35,
-        "rz_target_share": 0.3143
+        "team_rz_targets": 37,
+        "rz_target_share": 0.2973
       },
       {
         "player_id": "00-0038997",
@@ -19353,8 +19353,8 @@
         "position": "TE",
         "team": "TEN",
         "red_zone_targets": 10,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.1754
+        "team_rz_targets": 58,
+        "rz_target_share": 0.1724
       },
       {
         "player_id": "00-0033090",
@@ -19389,8 +19389,8 @@
         "position": "WR",
         "team": "LV",
         "red_zone_targets": 10,
-        "team_rz_targets": 71,
-        "rz_target_share": 0.1408
+        "team_rz_targets": 72,
+        "rz_target_share": 0.1389
       },
       {
         "player_id": "00-0036613",
@@ -19434,8 +19434,8 @@
         "position": "WR",
         "team": "TEN",
         "red_zone_targets": 10,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.1754
+        "team_rz_targets": 58,
+        "rz_target_share": 0.1724
       },
       {
         "player_id": "00-0039064",
@@ -19560,8 +19560,8 @@
         "position": "WR",
         "team": "MIA",
         "red_zone_targets": 8,
-        "team_rz_targets": 35,
-        "rz_target_share": 0.2286
+        "team_rz_targets": 37,
+        "rz_target_share": 0.2162
       },
       {
         "player_id": "00-0035719",
@@ -19632,8 +19632,8 @@
         "position": "WR",
         "team": "LV",
         "red_zone_targets": 8,
-        "team_rz_targets": 71,
-        "rz_target_share": 0.1127
+        "team_rz_targets": 72,
+        "rz_target_share": 0.1111
       },
       {
         "player_id": "00-0040128",
@@ -19686,8 +19686,8 @@
         "position": "WR",
         "team": "LV",
         "red_zone_targets": 7,
-        "team_rz_targets": 71,
-        "rz_target_share": 0.0986
+        "team_rz_targets": 72,
+        "rz_target_share": 0.0972
       },
       {
         "player_id": "00-0031381",
@@ -19713,8 +19713,8 @@
         "position": "WR",
         "team": "PHI",
         "red_zone_targets": 7,
-        "team_rz_targets": 31,
-        "rz_target_share": 0.2258
+        "team_rz_targets": 32,
+        "rz_target_share": 0.2188
       },
       {
         "player_id": "00-0041395",
@@ -19776,8 +19776,8 @@
         "position": "WR",
         "team": "CHI",
         "red_zone_targets": 7,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.1228
+        "team_rz_targets": 58,
+        "rz_target_share": 0.1207
       },
       {
         "player_id": "00-0040730",
@@ -19821,8 +19821,8 @@
         "position": "WR",
         "team": "TEN",
         "red_zone_targets": 6,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.1053
+        "team_rz_targets": 58,
+        "rz_target_share": 0.1034
       },
       {
         "player_id": "00-0033881",
@@ -19947,8 +19947,8 @@
         "position": "TE",
         "team": "LV",
         "red_zone_targets": 6,
-        "team_rz_targets": 71,
-        "rz_target_share": 0.0845
+        "team_rz_targets": 72,
+        "rz_target_share": 0.0833
       },
       {
         "player_id": "00-0038544",
@@ -20019,8 +20019,17 @@
         "position": "TE",
         "team": "TEN",
         "red_zone_targets": 5,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0877
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0862
+      },
+      {
+        "player_id": "00-0036275",
+        "name": "D.Swift",
+        "position": "RB",
+        "team": "CHI",
+        "red_zone_targets": 5,
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0862
       },
       {
         "player_id": "00-0040563",
@@ -20046,8 +20055,8 @@
         "position": "WR",
         "team": "LV",
         "red_zone_targets": 5,
-        "team_rz_targets": 71,
-        "rz_target_share": 0.0704
+        "team_rz_targets": 72,
+        "rz_target_share": 0.0694
       },
       {
         "player_id": "00-0041529",
@@ -20055,8 +20064,8 @@
         "position": "WR",
         "team": "MIA",
         "red_zone_targets": 5,
-        "team_rz_targets": 35,
-        "rz_target_share": 0.1429
+        "team_rz_targets": 37,
+        "rz_target_share": 0.1351
       },
       {
         "player_id": "00-0041547",
@@ -20190,8 +20199,8 @@
         "position": "WR",
         "team": "TEN",
         "red_zone_targets": 5,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0877
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0862
       },
       {
         "player_id": "00-0041044",
@@ -20271,8 +20280,8 @@
         "position": "WR",
         "team": "PHI",
         "red_zone_targets": 4,
-        "team_rz_targets": 31,
-        "rz_target_share": 0.129
+        "team_rz_targets": 32,
+        "rz_target_share": 0.125
       },
       {
         "player_id": "00-0038621",
@@ -20282,6 +20291,15 @@
         "red_zone_targets": 4,
         "team_rz_targets": 54,
         "rz_target_share": 0.0741
+      },
+      {
+        "player_id": "00-0034351",
+        "name": "D.Goedert",
+        "position": "TE",
+        "team": "PHI",
+        "red_zone_targets": 4,
+        "team_rz_targets": 32,
+        "rz_target_share": 0.125
       },
       {
         "player_id": "00-0040785",
@@ -20302,22 +20320,13 @@
         "rz_target_share": 0.0769
       },
       {
-        "player_id": "00-0036275",
-        "name": "D.Swift",
-        "position": "RB",
-        "team": "CHI",
-        "red_zone_targets": 4,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0702
-      },
-      {
         "player_id": "00-0038393",
         "name": "D.Wicks",
         "position": "WR",
         "team": "PHI",
         "red_zone_targets": 4,
-        "team_rz_targets": 31,
-        "rz_target_share": 0.129
+        "team_rz_targets": 32,
+        "rz_target_share": 0.125
       },
       {
         "player_id": "00-0039041",
@@ -20424,8 +20433,8 @@
         "position": "WR",
         "team": "LV",
         "red_zone_targets": 4,
-        "team_rz_targets": 71,
-        "rz_target_share": 0.0563
+        "team_rz_targets": 72,
+        "rz_target_share": 0.0556
       },
       {
         "player_id": "00-0040867",
@@ -20433,8 +20442,8 @@
         "position": "WR",
         "team": "PHI",
         "red_zone_targets": 4,
-        "team_rz_targets": 31,
-        "rz_target_share": 0.129
+        "team_rz_targets": 32,
+        "rz_target_share": 0.125
       },
       {
         "player_id": "00-0039880",
@@ -20442,8 +20451,8 @@
         "position": "WR",
         "team": "MIA",
         "red_zone_targets": 4,
-        "team_rz_targets": 35,
-        "rz_target_share": 0.1143
+        "team_rz_targets": 37,
+        "rz_target_share": 0.1081
       },
       {
         "player_id": "00-0038783",
@@ -20523,8 +20532,8 @@
         "position": "TE",
         "team": "PHI",
         "red_zone_targets": 4,
-        "team_rz_targets": 31,
-        "rz_target_share": 0.129
+        "team_rz_targets": 32,
+        "rz_target_share": 0.125
       },
       {
         "player_id": "00-0032104",
@@ -20590,6 +20599,15 @@
         "rz_target_share": 0.0395
       },
       {
+        "player_id": "00-0040705",
+        "name": "C.Dike",
+        "position": "WR",
+        "team": "TEN",
+        "red_zone_targets": 3,
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0517
+      },
+      {
         "player_id": "00-0038046",
         "name": "C.Kolar",
         "position": "TE",
@@ -20604,17 +20622,8 @@
         "position": "WR",
         "team": "TEN",
         "red_zone_targets": 3,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0526
-      },
-      {
-        "player_id": "00-0034351",
-        "name": "D.Goedert",
-        "position": "TE",
-        "team": "PHI",
-        "red_zone_targets": 3,
-        "team_rz_targets": 31,
-        "rz_target_share": 0.0968
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0517
       },
       {
         "player_id": "00-0032764",
@@ -20721,8 +20730,8 @@
         "position": "WR",
         "team": "MIA",
         "red_zone_targets": 3,
-        "team_rz_targets": 35,
-        "rz_target_share": 0.0857
+        "team_rz_targets": 37,
+        "rz_target_share": 0.0811
       },
       {
         "player_id": "00-0037801",
@@ -20941,13 +20950,13 @@
         "rz_target_share": 0.0294
       },
       {
-        "player_id": "00-0040705",
-        "name": "C.Dike",
+        "player_id": "00-0041525",
+        "name": "C.Bell",
         "position": "WR",
-        "team": "TEN",
+        "team": "MIA",
         "red_zone_targets": 2,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0351
+        "team_rz_targets": 37,
+        "rz_target_share": 0.0541
       },
       {
         "player_id": "00-0032398",
@@ -21009,8 +21018,8 @@
         "position": "TE",
         "team": "PHI",
         "red_zone_targets": 2,
-        "team_rz_targets": 31,
-        "rz_target_share": 0.0645
+        "team_rz_targets": 32,
+        "rz_target_share": 0.0625
       },
       {
         "player_id": "00-0039299",
@@ -21036,8 +21045,8 @@
         "position": "TE",
         "team": "LV",
         "red_zone_targets": 2,
-        "team_rz_targets": 71,
-        "rz_target_share": 0.0282
+        "team_rz_targets": 72,
+        "rz_target_share": 0.0278
       },
       {
         "player_id": "00-0039344",
@@ -21135,8 +21144,8 @@
         "position": "RB",
         "team": "MIA",
         "red_zone_targets": 2,
-        "team_rz_targets": 35,
-        "rz_target_share": 0.0571
+        "team_rz_targets": 37,
+        "rz_target_share": 0.0541
       },
       {
         "player_id": "00-0033376",
@@ -21153,8 +21162,8 @@
         "position": "RB",
         "team": "CHI",
         "red_zone_targets": 2,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0351
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0345
       },
       {
         "player_id": "00-0039364",
@@ -21180,8 +21189,8 @@
         "position": "RB",
         "team": "TEN",
         "red_zone_targets": 2,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0351
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0345
       },
       {
         "player_id": "00-0037277",
@@ -21216,8 +21225,8 @@
         "position": "TE",
         "team": "MIA",
         "red_zone_targets": 2,
-        "team_rz_targets": 35,
-        "rz_target_share": 0.0571
+        "team_rz_targets": 37,
+        "rz_target_share": 0.0541
       },
       {
         "player_id": "00-0038359",
@@ -21288,8 +21297,8 @@
         "position": "WR",
         "team": "PHI",
         "red_zone_targets": 1,
-        "team_rz_targets": 31,
-        "rz_target_share": 0.0323
+        "team_rz_targets": 32,
+        "rz_target_share": 0.0312
       },
       {
         "player_id": "00-0039912",
@@ -21351,8 +21360,8 @@
         "position": "TE",
         "team": "CHI",
         "red_zone_targets": 1,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0175
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0172
       },
       {
         "player_id": "00-0031484",
@@ -21414,8 +21423,8 @@
         "position": "RB",
         "team": "PHI",
         "red_zone_targets": 1,
-        "team_rz_targets": 31,
-        "rz_target_share": 0.0323
+        "team_rz_targets": 32,
+        "rz_target_share": 0.0312
       },
       {
         "player_id": "00-0040162",
@@ -21459,8 +21468,8 @@
         "position": "RB",
         "team": "PHI",
         "red_zone_targets": 1,
-        "team_rz_targets": 31,
-        "rz_target_share": 0.0323
+        "team_rz_targets": 32,
+        "rz_target_share": 0.0312
       },
       {
         "player_id": "00-0040876",
@@ -21603,8 +21612,8 @@
         "position": "WR",
         "team": "CHI",
         "red_zone_targets": 1,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0175
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0172
       },
       {
         "player_id": "00-0038728",
@@ -21666,8 +21675,8 @@
         "position": "RB",
         "team": "CHI",
         "red_zone_targets": 1,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0175
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0172
       },
       {
         "player_id": "00-0040131",
@@ -21738,8 +21747,8 @@
         "position": "RB",
         "team": "TEN",
         "red_zone_targets": 1,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0175
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0172
       },
       {
         "player_id": "00-0038976",
@@ -21801,8 +21810,8 @@
         "position": "RB",
         "team": "CHI",
         "red_zone_targets": 1,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0175
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0172
       },
       {
         "player_id": "00-0041443",
@@ -21819,8 +21828,8 @@
         "position": "TE",
         "team": "CHI",
         "red_zone_targets": 1,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0175
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0172
       },
       {
         "player_id": "00-0036646",
@@ -21837,8 +21846,8 @@
         "position": "TE",
         "team": "CHI",
         "red_zone_targets": 1,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0175
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0172
       },
       {
         "player_id": "00-0034270",
@@ -21963,8 +21972,8 @@
         "position": "WR",
         "team": "CHI",
         "red_zone_targets": 1,
-        "team_rz_targets": 57,
-        "rz_target_share": 0.0175
+        "team_rz_targets": 58,
+        "rz_target_share": 0.0172
       }
     ],
     "carries": [
@@ -25303,6 +25312,13 @@
         "red_zone_receptions": 0
       },
       {
+        "player_id": "00-0041525",
+        "name": "C.Bell",
+        "position": "WR",
+        "team": "MIA",
+        "red_zone_receptions": 0
+      },
+      {
         "player_id": "00-0036463",
         "name": "C.Blair",
         "position": "WR",
@@ -27741,6 +27757,13 @@
         "red_zone_receiving_yards": 0
       },
       {
+        "player_id": "00-0041525",
+        "name": "C.Bell",
+        "position": "WR",
+        "team": "MIA",
+        "red_zone_receiving_yards": 0
+      },
+      {
         "player_id": "00-0036463",
         "name": "C.Blair",
         "position": "WR",
@@ -29728,6 +29751,13 @@
         "name": "C.Allen",
         "position": "WR",
         "team": "KC",
+        "red_zone_receiving_tds": 0
+      },
+      {
+        "player_id": "00-0041525",
+        "name": "C.Bell",
+        "position": "WR",
+        "team": "MIA",
         "red_zone_receiving_tds": 0
       },
       {
